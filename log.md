@@ -11,6 +11,10 @@ Setiap entri diawali dengan prefix `## [YYYY-MM-DD] action | Title` agar mudah d
 
 ---
 
+## [2026-11-10] review | Kesenjangan Inspeksi Isi dan Komponen Web
+- **Target Files**: [[wiki/projects/visual-engine.md]], [[index.md]]
+- **Highlights**: Peninjauan arsitektur menunjukkan observasi saat ini kuat pada geometri/CSS/scroll, tetapi kurang screenshot dan teks publik untuk memahami isi komponen; deep capture juga hanya mengukur scroll programatik dan tidak memicu carousel berbasis wheel. Prioritas yang disarankan: screenshot multi-viewport, ekstraksi teks publik terbatas dengan redaksi, input wheel/horizontal, deep capture konten/visual, dan simpulan AI yang tertaut ke evidence. Tetap read-only; jangan submit form/login tanpa izin terpisah.
+
 ## [2026-11-10] diagnosis | Agrumea Homepage Memakai Wheel-Driven Slider
 - **Target Files**: [[wiki/projects/visual-engine.md]]
 - **Highlights**: Inspeksi awal memakai scrollTo sehingga tidak memicu carousel homepage. Browser pasif mengirim mouse-wheel `deltaY=600` mengubah progress UI menjadi 96% dan menggeser stoples, sementara `scrollY` tetap 0. Engine dan Studio deep-capture saat ini memakai window.scrollTo; status coverage complete pada halaman tanpa scroll tidak mencakup state wheel-driven. Dicatat sebagai keterbatasan pengukuran, bukan kesalahan pengguna.
