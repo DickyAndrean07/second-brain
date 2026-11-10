@@ -2,7 +2,7 @@
 type: project
 title: Visual Engine — Browser Automation & Animation Intelligence Architecture
 status: in-progress
-updated: 2026-11-06
+updated: 2026-11-10
 tags: [visual-engine, playwright, animation, scrollytelling, motion-capture, classification]
 ---
 
@@ -80,6 +80,20 @@ Dirancang sebagai fondasi modular untuk jangka panjang:
 - **Automated Tests**: 14/14 lulus (0 gagal, 0 dilewati).
 - **Integritas Skema**: Validasi terhadap `experiment.schema.json` (JSON Schema 2.1.0) 100% konsisten.
 - **Laporan & Evidence**: `measurement-quality.json`, `classification-evaluation.json`, dan `docs/verification-2d.md`.
+
+---
+
+## 🧪 Verifikasi VPS (10 Nov 2026)
+- Repo `https://github.com/DickyAndrean07/visual-engine.git` tersedia di `/home/ubuntu/visual-engine`; working tree bersih setelah pengujian.
+- Node.js `v22.23.1`; Playwright Chromium `158.0.8127.18` terpasang di cache VPS.
+- `npm run typecheck` dan `npm run build`: lulus.
+- Core suite `HERMES_TEST_CHANNEL='' npm test`: 28 lulus, 2 dilewati (controlled-run fixture tidak disediakan), 0 gagal.
+- Browser inspection terhadap domain milik Mas Dicky `https://dickyandrean.my.id/` berjalan dan menghasilkan evidence di `outputs/run-2026-11-10T14-18-52-771Z-VuVVyE/`; readiness ready, 12 section terpetakan, namun coverage tetap partial dengan sisa 2 px di luar viewport tersampel.
+- Studio suite diuji dengan Node 26.7 karena opsi `--test-isolation=none` pada script tidak dikenali Node 22: 19/20 lulus. Tes gagal `symlink project escape is denied`; pemeriksaan di `studio/src/core/paths.ts` memakai `existsSync` sebelum `lstatSync`, sehingga symlink dangling yang targetnya belum ada tidak terdeteksi. Jangan klaim Studio suite lulus sebelum guard ini diperbaiki.
+
+## Keputusan Alur AI untuk Rekomendasi Section
+- Untuk saat ini, rekomendasi section berbasis hasil inspeksi akan didiskusikan langsung dengan Diva di chat, bukan melalui API key 9Router atau adapter LLM terpisah di Studio.
+- Visual Engine tetap menghasilkan evidence browser; Diva membantu menginterpretasikan hasil dan merekomendasikan section. Integrasi otomatis dengan model profil Hermes ditunda.
 
 ---
 
