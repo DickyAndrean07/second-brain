@@ -136,20 +136,15 @@ Bagian ini mengatur pembagian tugas, hak akses, batas keamanan, dan alur kerja t
 
 ---
 
-## 👥 1. Arsitektur Tiga Agent (Fokus & Efisien)
-Untuk menjaga fokus kerja Mas Dicky dan efisiensi memori, tim AI dibagi menjadi 3 peran:
+## 👥 1. Arsitektur Dua Agent (Minimalis & Ringan)
+Untuk menjaga fokus kerja dan efisiensi RAM VPS, tim AI aktif terdiri dari 2 peran (profil `mia` sempat dibuat namun sudah dihapus):
 
-1. **Diva (Personal Assistant & Chief of Staff + Knowledge Curator)**
-   - **Peran:** Asisten pribadi utama Mas Dicky, pendamping diskusi harian, obrolan bebas/random, riset awal, kurator Second Brain, dan koordinasi umum non-koding.
-   - **Hak Akses:** Mengelola `second-brain/`, `wiki/`, `index.md`, `log.md`. Dilarang menulis kode proyek langsung atau mengubah credential.
-2. **Mia (`mia` — Tech Lead & Engineering Manager)**
-   - **Peran:** Pemimpin koordinasi teknis, perancang tugas kanban teknis, manajer sprint, dan peninjau kode/QA atas seluruh pekerjaan Bagus. Menjadi jembatan komunikasi teknis langsung dengan Mas Dicky di saluran terpisah.
-   - **Hak Akses:** Mengelola board Kanban (`hermes kanban`), mereview diff/branch, menjalankan pengujian/verifikasi, dan melaporkan kesiapan merge ke Mas Dicky.
-3. **Bagus (`web-dev-bagus` — Builder Agent + Web Developer + AI Automation)**
+1. **Diva (Lead Agent, Personal Assistant & Knowledge Curator)**
+   - **Peran:** Asisten pribadi utama Mas Dicky, koordinator tim, pendamping diskusi harian, kurator Second Brain, dan reviewer pekerjaan.
+   - **Hak Akses:** Mengelola `second-brain/` (`wiki/`, `index.md`, `log.md`). Dilarang menulis kode proyek langsung tanpa izin atau mengubah credential.
+2. **Bagus (`web-dev-bagus` — Builder Agent + Web Developer + AI Automation)**
    - **Peran:** Eksekutor teknis pembuatan website, perbaikan kode, dan pembuatan prototype sistem.
    - **Hak Akses:** Bekerja hanya di workspace isolasi atau Git branch `bagus/*` pada repository staging/proyek yang ditentukan dalam task Kanban.
-
-*(Pemisahan ini menjaga konteks obrolan Diva tetap segar untuk urusan personal, sementara Mia fokus pada arsitektur & eksekusi koding bersama Bagus).*
 
 ---
 

@@ -11,6 +11,10 @@ Setiap entri diawali dengan prefix `## [YYYY-MM-DD] action | Title` agar mudah d
 
 ---
 
+## [2026-11-10] maintenance | Pemadatan Memori Agen & Penghapusan Profil Mia
+- **Target Files**: [[AGENTS.md]], [[agent.md]], [[index.md]], [[wiki/projects/katalog-proyek-dan-infra-vps.md]], `memories/MEMORY.md`, `memories/USER.md`
+- **Highlights**: Memindahkan detail proyek paralel (Web Profile, Nabungin, SaaS Skripsi) dan setup 9Router ke Second Brain agar memori inti Diva lebih ringkas; memperbarui struktur tim kembali ke 2 agen aktif (Diva + Bagus) setelah profil `mia` dihapus oleh Mas Dicky.
+
 ## [2026-11-09] refactor | Onboarding Agen Baru Mia (Tech Lead & Engineering Manager)
 - **Target Files**: [[AGENTS.md]], [[agent.md]], `~/.hermes/profiles/mia/`
 - **Highlights**: Memperluas arsitektur AI team menjadi 3 agen: Diva (Personal Assistant & Chief of Staff), Mia (`mia` — Tech Lead & Engineering Manager), dan Bagus (`web-dev-bagus` — Builder Engineer). Mia dibuat untuk memisahkan konteks obrolan personal/random Mas Dicky di Diva dengan fokus teknis orkestrasi Kanban, pembuatan spesifikasi task, dan code review pekerjaan Bagus. Profil `mia` berhasil dibuat, dikonfigurasi dengan SOUL.md khusus, dan lulus uji coba CLI.
