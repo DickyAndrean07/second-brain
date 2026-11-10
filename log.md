@@ -11,6 +11,10 @@ Setiap entri diawali dengan prefix `## [YYYY-MM-DD] action | Title` agar mudah d
 
 ---
 
+## [2026-11-10] research | Inspeksi Agrumea Farm sebagai Referensi Katalog Produk
+- **Target Files**: [[wiki/projects/visual-engine.md]], [[index.md]]
+- **Highlights**: Menginspeksi homepage, katalog `/en/dispensa`, dan detail Orange Marmalade memakai Visual Engine read-only. Dicatat pola visual editorial dan struktur kategori/carousel/halaman produk, beserta rekomendasi adaptasi untuk katalog obat tanpa meniru kekurangan navigasi dan tanpa memberi rekomendasi obat klinis otomatis.
+
 ## [2026-11-10] decision | Diva Mengelola Inspeksi Visual dan Rekomendasi Section
 - **Target Files**: [[wiki/projects/visual-engine.md]], [[index.md]]
 - **Highlights**: Memperjelas bahwa pengumpulan data browser dilakukan oleh Playwright tanpa LLM, sementara Diva tetap aktif menentukan parameter inspeksi, memeriksa cakupan/evidence, meminta pengukuran tambahan bila perlu, dan membahas rekomendasi section dengan Mas Dicky. Tidak memakai API key/LLM terpisah Studio untuk workflow ini.

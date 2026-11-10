@@ -96,6 +96,14 @@ Dirancang sebagai fondasi modular untuk jangka panjang:
 - Setelah bukti inspeksi cukup, Diva berdiskusi langsung dengan Mas Dicky di chat untuk menafsirkan struktur dan perilaku situs serta merekomendasikan section yang cocok. Keputusan akhir tetap bersama Mas Dicky.
 - Untuk saat ini tidak menggunakan API key 9Router atau adapter LLM terpisah di Studio; integrasi otomatis dengan model profil Hermes ditunda.
 
+## Referensi Inspeksi — Agrumea Farm
+- **URL**: `https://www.agrumeafarm.it/en` (inspeksi publik read-only, 10 Nov 2026).
+- **Visual observed**: latar krem, logo/header fixed, switch bahasa IT/EN, menu minimal; hero editorial layar penuh dengan judul besar serif, bentuk burgundy, aksen oranye, foto/animasi stoples dan ajakan “Scroll to discover”. Visual inspection homepage hanya dua sampel karena halaman hero membatasi scroll dokumen; isi lanjutan homepage belum tervalidasi.
+- **Catalog `/en/dispensa`**: Playwright menangkap 70 sampel, cakupan lengkap 0–11,079 px, 12 section. Ada intro editorial, foto lifestyle besar, kategori Jams/Creams/Savoury/Mono Pack, carousel/tautan produk, pilihan ukuran, tabel informasi Mono Pack, lalu CTA kontak/footer. Tidak terlihat pencarian, filter produk, harga, atau keranjang pada teks/elemen yang diamati.
+- **Detail produk jeruk** (`/en/dispensa/marmellata_arancia`): judul besar, foto stoples, deskripsi singkat, bahan, penanda organik, ukuran 240 g dan 1.2 kg, serta petunjuk galeri foto dengan tombol panah keyboard.
+- **Rekomendasi untuk web katalog obat**: ambil inspirasi dari identitas visual, fotografi produk dan halaman detail yang editorial; jangan tiru navigasi yang minim fungsi. Prioritaskan pencarian/filter katalog yang jelas, kartu dengan nama/bentuk/kekuatan produk, detail informasi yang bersumber dari client/apoteker, keterbacaan dan akses cepat untuk bertanya ke apoteker. Hindari rekomendasi obat berbasis gejala tanpa validasi tenaga kesehatan.
+- **Batas inspeksi**: lima request analytics/telemetry non-read-only diblokir oleh guard; 0 runtime JS errors, 5 console errors dicatat tanpa isi pesan. Tidak mengklik tombol menu/CTA atau mengirim form.
+
 ---
 
 ## 📌 Batasan Saat Ini & Rekomendasi Selanjutnya
