@@ -1,7 +1,7 @@
 ---
 type: log
 title: Second Brain Operations Log
-updated: 2026-10-22
+updated: 2026-11-10
 ---
 
 # 📜 Second Brain — Operations Log
@@ -10,6 +10,10 @@ Catatan kronologis semua aktivitas pemeliharaan wiki (ingest, query, lint, refac
 Setiap entri diawali dengan prefix `## [YYYY-MM-DD] action | Title` agar mudah di-parse dan dilacak.
 
 ---
+
+## [2026-11-10] idea | Rekaman Sinkron untuk Inspeksi Scrollytelling
+- **Target Files**: [[wiki/projects/visual-engine.md]], [[index.md]]
+- **Highlights**: Mas Dicky tertarik pada website scrollytelling dan animasi saat scroll. Ide pengembangan: mode deep-capture yang merekam klip pendek dari section terpilih dengan input scroll/wheel dan timestamp, lalu menautkan keyframe ke screenshot serta bukti DOM, teks, posisi, dan transform. Video memberi konteks alur gerak; data terstruktur menjelaskan komponennya. Belum dijadwalkan dan belum termasuk scope task Bagus yang sedang berjalan.
 
 ## [2026-11-10] review | Kesenjangan Inspeksi Isi dan Komponen Web
 - **Target Files**: [[wiki/projects/visual-engine.md]], [[index.md]]
