@@ -11,6 +11,10 @@ Setiap entri diawali dengan prefix `## [YYYY-MM-DD] action | Title` agar mudah d
 
 ---
 
+## [2026-11-10] decision | Review Diva, Commit Branch, dan Laporan Bagus
+- **Target Files**: [[AGENTS.md]], `~/.hermes/profiles/web-dev-bagus/SOUL.md`, [[index.md]]
+- **Highlights**: Mas Dicky menetapkan alur wajib: Bagus segera meminta review Diva setelah implementasi; jika sesuai DoD, Bagus membuat commit lokal di branch fitur dan mengirim hash, test, serta laporan kepada Mas Dicky. Jika belum sesuai, revisi dan ajukan ulang. Push, merge, deploy, dan perubahan produksi tetap memerlukan persetujuan owner terpisah.
+
 ## [2026-11-10] idea | Rekaman Sinkron untuk Inspeksi Scrollytelling
 - **Target Files**: [[wiki/projects/visual-engine.md]], [[index.md]]
 - **Highlights**: Mas Dicky tertarik pada website scrollytelling dan animasi saat scroll. Ide pengembangan: mode deep-capture yang merekam klip pendek dari section terpilih dengan input scroll/wheel dan timestamp, lalu menautkan keyframe ke screenshot serta bukti DOM, teks, posisi, dan transform. Video memberi konteks alur gerak; data terstruktur menjelaskan komponennya. Belum dijadwalkan dan belum termasuk scope task Bagus yang sedang berjalan.

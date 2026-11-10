@@ -193,13 +193,14 @@ BACKLOG ──► READY ──► IN_PROGRESS ──► REVIEW ──► APPROVE
 ### Alur Eksekusi Multi-Task Otonom (Autonomous Pipeline Loop):
 Untuk proyek bertahap (seperti 6 task EduNotify):
 1. **Diva Mengelola Estafet Task**: Diva bertindak sebagai orkestrator pipeline.
-2. **Review & Auto-Dispatch**:
-   - Jika Task $N$ selesai dan diajukan Bagus via `kanban_request_review`, Diva langsung mengaudit hasil kode di branch fitur.
-   - **Jika Gagal**: Diva mengirim feedback revisi (`CHANGES_REQUESTED`) ke Bagus.
-   - **Jika Lolos**: Diva menyetujui Task $N$ (`APPROVED`/`DONE`), lalu **secara otomatis membuat dan mengirim Task $N+1$ ke Kanban** untuk dikerjakan Bagus tanpa perlu menunggu Mas Dicky menjadi kurir pesan.
-3. **Penyampaian Laporan Akhir**:
-   - Siklus estafet berlanjut otomatis sampai seluruh task (Task 1 s/d 6) selesai dikerjakan dan divalidasi.
-   - Begitu seluruh rangkaian task tuntas, Diva menyusun laporan komprehensif kepada Mas Dicky untuk review final dan persetujuan merge ke `main`.
+2. **Review, Commit & Laporan**:
+   - Setelah implementasi, Bagus langsung meminta review Diva via Kanban dengan ringkasan perubahan, file, branch, hasil tes, keterbatasan, dan diff/report yang diperlukan.
+   - Jika belum sesuai DoD, Diva meminta perubahan; Bagus memperbaiki lalu mengajukan review ulang.
+   - Jika Diva menyetujui, Bagus langsung membuat commit lokal berisi hanya diff yang telah direview pada branch fitur. Jangan commit ke `main`.
+   - Setelah commit, Bagus melaporkan hash, status working tree, hasil test, dan ringkasan kepada Mas Dicky. Diva memverifikasi hash/branch dan laporan sebelum menandai task selesai.
+   - Untuk task yang tidak mengubah repository, tidak perlu membuat commit; tetap minta review dan laporkan artefak.
+   - Push, merge, deploy, atau perubahan produksi tetap memerlukan persetujuan Mas Dicky terpisah.
+3. **Estafet Task**: Setelah commit dan laporan task diverifikasi, Diva dapat melanjutkan hanya ke task berikutnya yang sudah disetujui/diotorisasi.
 4. **Pencegahan Kegagalan (Circuit Breaker)**:
    - Jika Bagus mengalami error kritis atau gagal memenuhi kriteria sebanyak 2 kali berturut-turut pada task yang sama, loop otomatis dihentikan dan Diva langsung melapor kepada Mas Dicky untuk arahan lanjutan.
 
