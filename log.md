@@ -11,6 +11,10 @@ Setiap entri diawali dengan prefix `## [YYYY-MM-DD] action | Title` agar mudah d
 
 ---
 
+## [2026-11-10] decision | Diva Mengelola Inspeksi Visual dan Rekomendasi Section
+- **Target Files**: [[wiki/projects/visual-engine.md]], [[index.md]]
+- **Highlights**: Memperjelas bahwa pengumpulan data browser dilakukan oleh Playwright tanpa LLM, sementara Diva tetap aktif menentukan parameter inspeksi, memeriksa cakupan/evidence, meminta pengukuran tambahan bila perlu, dan membahas rekomendasi section dengan Mas Dicky. Tidak memakai API key/LLM terpisah Studio untuk workflow ini.
+
 ## [2026-11-10] test | Visual Engine di VPS & Alur Rekomendasi Diva
 - **Target Files**: [[wiki/projects/visual-engine.md]], [[index.md]]
 - **Highlights**: Menjalankan typecheck/build, core suite (28 pass, 2 skip), serta browser inspection `dickyandrean.my.id` memakai Playwright Chromium di VPS. Satu test Studio gagal pada penolakan dangling symlink; dicatat sebagai isu keamanan untuk diperbaiki sebelum menyatakan seluruh suite lulus. Diputuskan rekomendasi section sementara dibahas langsung bersama Diva dari evidence inspection, tanpa integrasi 9Router/API key Studio.

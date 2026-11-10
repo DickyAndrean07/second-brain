@@ -91,9 +91,10 @@ Dirancang sebagai fondasi modular untuk jangka panjang:
 - Browser inspection terhadap domain milik Mas Dicky `https://dickyandrean.my.id/` berjalan dan menghasilkan evidence di `outputs/run-2026-11-10T14-18-52-771Z-VuVVyE/`; readiness ready, 12 section terpetakan, namun coverage tetap partial dengan sisa 2 px di luar viewport tersampel.
 - Studio suite diuji dengan Node 26.7 karena opsi `--test-isolation=none` pada script tidak dikenali Node 22: 19/20 lulus. Tes gagal `symlink project escape is denied`; pemeriksaan di `studio/src/core/paths.ts` memakai `existsSync` sebelum `lstatSync`, sehingga symlink dangling yang targetnya belum ada tidak terdeteksi. Jangan klaim Studio suite lulus sebelum guard ini diperbaiki.
 
-## Keputusan Alur AI untuk Rekomendasi Section
-- Untuk saat ini, rekomendasi section berbasis hasil inspeksi akan didiskusikan langsung dengan Diva di chat, bukan melalui API key 9Router atau adapter LLM terpisah di Studio.
-- Visual Engine tetap menghasilkan evidence browser; Diva membantu menginterpretasikan hasil dan merekomendasikan section. Integrasi otomatis dengan model profil Hermes ditunda.
+## Keputusan Alur Inspeksi & Rekomendasi Section
+- Inspeksi browser tetap dikumpulkan oleh kode Visual Engine (Playwright, tanpa LLM/API key). Namun Diva **ikut mengelola proses inspeksi**: membantu menentukan URL/viewport/section dan batas sampling, menjalankan atau mengarahkan perintah inspeksi di VPS, memeriksa readiness/coverage/report/screenshot, lalu meminta inspeksi tambahan bila bukti belum cukup.
+- Setelah bukti inspeksi cukup, Diva berdiskusi langsung dengan Mas Dicky di chat untuk menafsirkan struktur dan perilaku situs serta merekomendasikan section yang cocok. Keputusan akhir tetap bersama Mas Dicky.
+- Untuk saat ini tidak menggunakan API key 9Router atau adapter LLM terpisah di Studio; integrasi otomatis dengan model profil Hermes ditunda.
 
 ---
 
