@@ -11,6 +11,10 @@ Setiap entri diawali dengan prefix `## [YYYY-MM-DD] action | Title` agar mudah d
 
 ---
 
+## [2026-11-10] diagnosis | Agrumea Homepage Memakai Wheel-Driven Slider
+- **Target Files**: [[wiki/projects/visual-engine.md]]
+- **Highlights**: Inspeksi awal memakai scrollTo sehingga tidak memicu carousel homepage. Browser pasif mengirim mouse-wheel `deltaY=600` mengubah progress UI menjadi 96% dan menggeser stoples, sementara `scrollY` tetap 0. Engine dan Studio deep-capture saat ini memakai window.scrollTo; status coverage complete pada halaman tanpa scroll tidak mencakup state wheel-driven. Dicatat sebagai keterbatasan pengukuran, bukan kesalahan pengguna.
+
 ## [2026-11-10] research | Inspeksi Agrumea Farm sebagai Referensi Katalog Produk
 - **Target Files**: [[wiki/projects/visual-engine.md]], [[index.md]]
 - **Highlights**: Menginspeksi homepage, katalog `/en/dispensa`, dan detail Orange Marmalade memakai Visual Engine read-only. Dicatat pola visual editorial dan struktur kategori/carousel/halaman produk, beserta rekomendasi adaptasi untuk katalog obat tanpa meniru kekurangan navigasi dan tanpa memberi rekomendasi obat klinis otomatis.
