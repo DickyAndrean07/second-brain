@@ -17,7 +17,7 @@ Setiap entri diawali dengan prefix `## [YYYY-MM-DD] action | Title` agar mudah d
 
 ## [2026-11-10] diagnosis | Agrumea Homepage Memakai Wheel-Driven Slider
 - **Target Files**: [[wiki/projects/visual-engine.md]]
-- **Highlights**: Inspeksi awal memakai scrollTo sehingga tidak memicu carousel homepage. Browser pasif mengirim mouse-wheel `deltaY=600` mengubah progress UI menjadi 96% dan menggeser stoples, sementara `scrollY` tetap 0. Engine dan Studio deep-capture saat ini memakai window.scrollTo; status coverage complete pada halaman tanpa scroll tidak mencakup state wheel-driven. Dicatat sebagai keterbatasan pengukuran, bukan kesalahan pengguna.
+- **Highlights**: Inspeksi awal Visual Engine melewatkan carousel karena halaman tidak mempunyai native scroll. Verifikasi terpisah dengan Playwright mouse-wheel menemukan 10 label canvas dan 10 item produk; progress 0%→62%→96%→100% sementara `scrollY` tetap 0 dan product-card transforms berubah. Kode CLI dan Studio deep capture saat ini hanya memakai `window.scrollTo`; wheel-input belum menjadi fitur bawaan. Dicatat sebagai limitation dan kebutuhan pengembangan.
 
 ## [2026-11-10] research | Inspeksi Agrumea Farm sebagai Referensi Katalog Produk
 - **Target Files**: [[wiki/projects/visual-engine.md]], [[index.md]]
