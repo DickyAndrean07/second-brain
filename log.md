@@ -11,6 +11,10 @@ Setiap entri diawali dengan prefix `## [YYYY-MM-DD] action | Title` agar mudah d
 
 ---
 
+## [2026-11-11] review | Arsip Evidence Agrumea Diperbaiki, Masih Menunggu Verdict
+- **Target Files**: [[wiki/projects/agrumea-replication-test.md]], [[index.md]]
+- **Highlights**: Review putaran 1 menemukan arsip evidence awal kehilangan screenshot rujukan. Bagus memperbaiki arsip pada task sama `t_f9b58745`; cek mandiri Diva: 48/48 link route matrix, 12/12 rujukan wheel screenshot, CRC dan hash valid. Status masih review, belum commit/push, dan sign-off visual owner belum diberikan.
+
 ## [2026-11-11] review | Handoff Inspeksi dan Mockup Agrumea
 - **Target Files**: [[wiki/projects/agrumea-replication-test.md]], [[index.md]]
 - **Highlights**: Bagus mengajukan review task `t_f9b58745`: 17 route unik, 22 capture Visual Engine dan 78 screenshot, mockup interaktif 3 screen serta arsip offline. Diva mengulang browser check desktop/mobile, memeriksa screenshot sumber/mockup dan arsip, tanpa menyebut situs penuh telah selesai. Status masih review; sign-off visual Dicky wajib sebelum implementasi semua route.

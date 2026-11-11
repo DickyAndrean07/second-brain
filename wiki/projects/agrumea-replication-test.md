@@ -30,7 +30,7 @@ tags: [visual-engine, web-reconstruction, scrollytelling, qa]
 ## Progress 11 Nov 2026 — Handoff Review
 - Bagus mengirim task `t_f9b58745` untuk review Diva: 17 rute publik unik `/en` diinspeksi melalui 22 capture Visual Engine (17 desktop, 5 mobile) dan 78 screenshot evidence; route matrix dan design system tersimpan di workspace task `/home/ubuntu/.hermes/kanban/workspaces/t_f9b58745/`.
 - Proyek mockup terpisah `agrumea-replica/` berisi preview interaktif **tiga screen saja**: Home dengan wheel jar, Pantry, Orange detail; menu desktop/mobile. Arsip preview offline tersedia di attachment task. Ini bukan replika multi-halaman final; ada 7 jar per preview (sumber 10), font Typekit belum dibundel, dan interaksi touch/gallery/IT/Shop belum diuji.
-- Diva menjalankan ulang browser check desktop/mobile (wheel, menu, navigasi, gambar lokal) tanpa JS errors/non-GET requests pada mockup, memeriksa screenshot sumber vs mockup, metadata 22 capture HTTP 200, dan integritas arsip. Review Kanban masih berlangsung, belum ada commit. Sign-off visual Mas Dicky tetap gerbang sebelum implementasi penuh.
+- Review putaran 1 meminta perbaikan: arsip evidence awal tidak memuat semua screenshot yang dirujuk route matrix/wheel trace. Bagus mengirim `inspection-evidence-review-fixed.zip`; Diva mengecek mandiri 48/48 tautan matriks, 12/12 rujukan wheel screenshot, checksum/CRC, dan tidak ada path arsip berbahaya. **Status tetap review**, belum ada commit/push/deploy; ini belum sign-off visual Dicky.
 
 ## Rujukan internal
 - [[wiki/projects/visual-engine]] — bukti inspeksi Agrumea awal dan keterbatasan pengukuran.
