@@ -32,5 +32,10 @@ tags: [visual-engine, web-reconstruction, scrollytelling, qa]
 - Proyek mockup terpisah `agrumea-replica/` berisi preview interaktif **tiga screen saja**: Home dengan wheel jar, Pantry, Orange detail; menu desktop/mobile. Arsip preview offline tersedia di attachment task. Ini bukan replika multi-halaman final; ada 7 jar per preview (sumber 10), font Typekit belum dibundel, dan interaksi touch/gallery/IT/Shop belum diuji.
 - Review putaran 1 meminta perbaikan: arsip evidence awal tidak memuat semua screenshot yang dirujuk route matrix/wheel trace. Bagus mengirim `inspection-evidence-review-fixed.zip`; Diva mengecek mandiri 48/48 tautan matriks, 12/12 rujukan wheel screenshot, checksum/CRC, dan tidak ada path arsip berbahaya. **Status tetap review**, belum ada commit/push/deploy; ini belum sign-off visual Dicky.
 
+## Progress 11 Nov 2026 (Malam) — Preloader `SiteFruitLoaderIntro` via Codex CLI
+- Setelah profil Bagus dihapus dan Mas Dicky meninjau preview lokal `127.0.0.1:8000/docs/design-mockup.html`, Mas Dicky meminta preloader agar sama persis dengan situs asli (`https://www.agrumeafarm.it/en`).
+- Diva menginspeksi live preloader via browser (`SiteFruitLoaderIntro`: 22 buah SVG jatuh dengan fisika Matter.js, `gravity.y = 3.35`, counter kubik `0%` → `100%`, lalu sweep panel oranye `#e94e1b` + garis sapuan krem naik), menutup browser sebelum coding (aturan 1 pekerjaan VPS), lalu mengeksekusi implementasi via **Codex CLI (`codex exec --sandbox danger-full-access`)** menggunakan `assets/matter.min.js` (Matter.js `0.20.0`) dan `assets/preloader-fruits.js` (11 SVG buah unik digandakan 2×) secara offline.
+- Verifikasi mandiri: `check-mockup.mjs`, `check-links.mjs`, dan `check-motion.mjs` lulus tanpa error, serta uji live pada `http://127.0.0.1:8000/docs/design-mockup.html` mencatat `0%` → `100%` (`t=2.0s`), `.is-closing` (`t=2.25s–3.75s`), dan `loaderState: 'done'` (`t=4.0s`) tanpa console error. Belum di-commit, menunggu cek reload dari Mas Dicky via Termius.
+
 ## Rujukan internal
 - [[wiki/projects/visual-engine]] — bukti inspeksi Agrumea awal dan keterbatasan pengukuran.

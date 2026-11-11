@@ -11,6 +11,10 @@ Setiap entri diawali dengan prefix `## [YYYY-MM-DD] action | Title` agar mudah d
 
 ---
 
+## [2026-11-11] feat | Tambah Preloader Matter.js Agrumea via Codex CLI
+- **Target Files**: [[wiki/projects/agrumea-replication-test.md]] (workspace proyek: `agrumea-replica/docs/design-mockup.html`, `assets/matter.min.js`, `assets/preloader-fruits.js`, `assets/sources.json`, `docs/check-links.mjs`, `docs/check-motion.mjs`)
+- **Highlights**: Menginspeksi komponen live `SiteFruitLoaderIntro` Agrumea, membundel Matter.js dan 11 SVG buah secara offline, lalu menambahkan preloader penuh (counter `0%`–`100%`, 22 buah jatuh dengan fisika, sapuan panel oranye penutup) melalui 1 eksekusi Codex CLI. Seluruh script check dan uji live `127.0.0.1:8000` lulus; menunggu review ulang Mas Dicky via Termius.
+
 ## [2026-11-11] verify | Smoke Test Codex CLI Berhasil dengan `--sandbox danger-full-access`
 - **Target Files**: [[wiki/entities/codex-cli.md]]
 - **Highlights**: Mas Dicky login ChatGPT pada Codex CLI (`model = "gpt-6-sol"`). Smoke test mode `--sandbox workspace-write` gagal menulis file karena `bubblewrap` tidak terpasang dan `kernel.apparmor_restrict_unprivileged_userns = 1`. Atas izin eksplisit Mas Dicky, smoke test dijalankan dengan `--sandbox danger-full-access` di folder Git scratch dan berhasil (`hello.txt` terverifikasi, lalu scratch dibersihkan).
