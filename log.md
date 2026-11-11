@@ -11,6 +11,10 @@ Setiap entri diawali dengan prefix `## [YYYY-MM-DD] action | Title` agar mudah d
 
 ---
 
+## [2026-11-11] verify | Smoke Test Codex CLI Berhasil dengan `--sandbox danger-full-access`
+- **Target Files**: [[wiki/entities/codex-cli.md]]
+- **Highlights**: Mas Dicky login ChatGPT pada Codex CLI (`model = "gpt-6-sol"`). Smoke test mode `--sandbox workspace-write` gagal menulis file karena `bubblewrap` tidak terpasang dan `kernel.apparmor_restrict_unprivileged_userns = 1`. Atas izin eksplisit Mas Dicky, smoke test dijalankan dengan `--sandbox danger-full-access` di folder Git scratch dan berhasil (`hello.txt` terverifikasi, lalu scratch dibersihkan).
+
 ## [2026-11-11] setup | Instalasi Codex CLI & Aturan 1 Pekerjaan Sekaligus
 - **Target Files**: [[AGENTS.md]], [[wiki/entities/codex-cli.md]], [[index.md]], `~/.hermes/profiles/diva/SOUL.md`, `memories/MEMORY.md`
 - **Highlights**: Memasang `@openai/codex` (`codex-cli 0.167.1`) ke `/home/ubuntu/.local/bin/codex` dan mengaktifkan skill `codex` di Diva. Menambahkan aturan wajib maksimal 1 pekerjaan coding/Codex CLI aktif sekaligus di VPS (2 vCPU / 3.6 GiB RAM) agar tidak tumpang tindih dengan build atau Playwright. Codex CLI masih berstatus belum login (`Not logged in`), menunggu `codex login --device-auth` dari Mas Dicky.
