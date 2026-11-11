@@ -11,6 +11,11 @@ Setiap entri diawali dengan prefix `## [YYYY-MM-DD] action | Title` agar mudah d
 
 ---
 
+## [2026-11-11] analysis | Perbandingan Status SEPEKAN Tidak Menentukan Urutan Pengajuan
+- **Target Files**: [[wiki/projects/usulan-ai-automation-magang-diskominfo-pt-gcs.md]], [[index.md]]
+- **Highlights**: Daftar publik menampilkan Dicky (row 35) pada Verifikasi, sementara row sesudahnya ada yang Selesai. Namun kolom publik mencantumkan tanggal kegiatan, bukan tanggal submit, sehingga tidak membuktikan urutan pengajuan atau penyebab perbedaan status. Alur resmi portal mencakup Verifikasi Data, Lengkapi Data, Persetujuan Litbang, dan langkah berikutnya; alasan spesifik tetap harus dikonfirmasi ke Bappeda/Litbang.
+- **Sources**: `https://sepekan.gresikkab.go.id/pengajuan/6`; `https://sepekan.gresikkab.go.id/`
+
 ## [2026-11-11] verification | Perihal SEPEKAN Dicky Terlihat di Daftar Publik
 - **Target Files**: [[wiki/projects/usulan-ai-automation-magang-diskominfo-pt-gcs.md]], [[index.md]]
 - **Highlights**: Daftar publik SEPEKAN menampilkan M. Dicky Andrean (baris 35) dengan Perihal judul proposal magang yang sama dan status Verifikasi. Contoh pemohon lain menggunakan Perihal generik maupun judul proposal panjang; tidak ada indikasi format Perihal Dicky salah. Status Verifikasi bukan keputusan akhir.
