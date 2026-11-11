@@ -2,7 +2,7 @@
 type: project-proposal
 title: Usulan Proyek AI Automation Magang — Diskominfo Gresik vs PT GCS
 created: 2026-11-05
-updated: 2026-11-05
+updated: 2026-11-11
 status: draft
 tags:
   - magang
@@ -34,6 +34,7 @@ Dokumen referensi eksplorasi usulan sistem berbasis **Web Development** dan **AI
 > **"PENERAPAN AI AUTOMATION UNTUK OPTIMALISASI LAYANAN DIGITAL DAN MONITORING KEAMANAN SPBE PADA DINAS KOMUNIKASI DAN INFORMATIKA KABUPATEN GRESIK"**
 - **Fungsi**: Digunakan pada kolom form *Judul Kegiatan* portal SEPEKAN Bappeda Gresik dan sampul dokumen proposal magang/PKL.
 - **Cakupan Payung**: Mengakomodasi 2 pilar kebutuhan utama Diskominfo: Optimalisasi Layanan Digital (Aptika / Lapor GUS & Service Desk) serta Monitoring Keamanan SPBE (Persandian / CSIRT Subdomain Guard).
+- **Status Pengajuan SEPEKAN (11 Nov 2026)**: Menurut update Mas Dicky, pengajuan di portal kini berada pada tahap **Verifikasi**. Tahap ini belum berarti ACC/diterima; hasil verifikasi masih ditunggu.
 
 ### 1. AI Subdomain Guard & Visual Deface Inspector (Cybersecurity AI) ⭐ [Rekomendasi Utama]
 - **Latar Belakang Masalah**:

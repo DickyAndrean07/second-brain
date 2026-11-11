@@ -1,7 +1,7 @@
 ---
 type: log
 title: Second Brain Operations Log
-updated: 2026-11-10
+updated: 2026-11-11
 ---
 
 # 📜 Second Brain — Operations Log
@@ -10,6 +10,10 @@ Catatan kronologis semua aktivitas pemeliharaan wiki (ingest, query, lint, refac
 Setiap entri diawali dengan prefix `## [YYYY-MM-DD] action | Title` agar mudah di-parse dan dilacak.
 
 ---
+
+## [2026-11-11] progress | Pengajuan SEPEKAN Masuk Tahap Verifikasi
+- **Target Files**: [[wiki/projects/usulan-ai-automation-magang-diskominfo-pt-gcs.md]], [[index.md]]
+- **Highlights**: Mas Dicky menginformasikan bahwa status pengajuan magang di portal SEPEKAN sekarang berada pada tahap Verifikasi. Belum ada konfirmasi ACC/diterima.
 
 ## [2026-11-10] decision | Prioritas Bukti Visual di Atas Optimasi Storage
 - **Target Files**: [[wiki/projects/visual-engine.md]], [[index.md]]
