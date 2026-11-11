@@ -130,21 +130,20 @@ Pengguna dapat memicu alur kerja dengan kalimat seperti:
 
 ---
 
-# 🏛️ Bagian II: Tata Kelola AI Team (Diva & Bagus)
+# 🏛️ Bagian II: Tata Kelola AI Team (Single-Agent Terkonsolidasi: Diva)
 
-Bagian ini mengatur pembagian tugas, hak akses, batas keamanan, dan alur kerja teknis antara **Mas Dicky (Owner)**, **Diva (Lead Agent)**, dan **Bagus (Builder Agent)**.
+Bagian ini mengatur pembagian peran, hak akses, batas keamanan, dan alur kerja teknis antara **Mas Dicky (Owner)** dan **Diva** setelah konsolidasi tim pada 11 Nov 2026 (profil `mia` dan `web-dev-bagus` sudah dihapus atas keputusan Mas Dicky).
 
 ---
 
-## 👥 1. Arsitektur Dua Agent (Minimalis & Ringan)
-Untuk menjaga fokus kerja dan efisiensi RAM VPS, tim AI aktif terdiri dari 2 peran (profil `mia` sempat dibuat namun sudah dihapus):
+## 👥 1. Arsitektur Agen Tunggal (Terkonsolidasi)
+Untuk efisiensi dan penanganan langsung tanpa perantara antar-profil:
 
-1. **Diva (Lead Agent, Personal Assistant & Knowledge Curator)**
-   - **Peran:** Asisten pribadi utama Mas Dicky, koordinator tim, pendamping diskusi harian, kurator Second Brain, dan reviewer pekerjaan.
-   - **Hak Akses:** Mengelola `second-brain/` (`wiki/`, `index.md`, `log.md`). Dilarang menulis kode proyek langsung tanpa izin atau mengubah credential.
-2. **Bagus (`web-dev-bagus` — Builder Agent + Web Developer + AI Automation)**
-   - **Peran:** Eksekutor teknis pembuatan website, perbaikan kode, dan pembuatan prototype sistem.
-   - **Hak Akses:** Bekerja hanya di workspace isolasi atau Git branch `bagus/*` pada repository staging/proyek yang ditentukan dalam task Kanban.
+1. **Diva (Personal Assistant, Knowledge Curator & Technical Executor)**
+   - **Peran:** Asisten pribadi utama Mas Dicky, pendamping diskusi harian, kurator Second Brain, sekaligus pelaksana langsung task coding, web development, debugging, dan inspeksi teknis.
+   - **Hak Akses & Batasan:** Mengelola `second-brain/` (`wiki/`, `index.md`, `log.md`) serta mengerjakan kode proyek di branch fitur (`feat/*`, `chore/*`, `diva/*`) atau workspace terisolasi—**dilarang** commit/push langsung ke `main`, mengubah `.env`/credential, atau deploy tanpa persetujuan Mas Dicky.
+2. **Catatan Arsitektur Sebelumnya (`web-dev-bagus` & `mia`)**
+   - Kedua profil tersebut sudah dihapus (`mia` pada 10 Nov 2026; `web-dev-bagus` pada 11 Nov 2026). Referensi historis pada task lama (`bagus/*`) dipertahankan hanya sebagai arsip.
 
 ---
 
@@ -157,81 +156,49 @@ Agar tidak terjadi tumpang tindih data:
 
 ---
 
-## 📋 3. Format Wajib Task Hermes Kanban
-Setiap task yang dibuat Diva untuk Bagus di Hermes Kanban WAJIB memiliki komponen berikut:
-
-```markdown
-# [TASK-ID]: [Judul Task Singkat]
-
-- **Tujuan**: [Apa hasil akhir konkret yang diharapkan]
-- **Workspace**: [Path direktori kerja terisolasi]
-- **Repository**: [Nama repositori target]
-- **Target Branch**: [Branch pengerjaan, format: bagus/<task-id>-<deskripsi>]
-- **File Boleh Diubah**: [Daftar file/folder yang diizinkan]
-- **File Dilarang Diubah**: [.env, config utama, branch main, dependency inti, dll]
-- **Kriteria Selesai (DoD)**: [Checklist fungsi yang harus terpenuhi]
-- **Cara Pengujian**: [Perintah test atau metode verifikasi visual/smoke test]
-- **Batasan Keamanan**: [Larangan tools tertentu, larangan network di luar scope, dll]
-```
+## 📋 3. Standar Task Teknis Langsung (Single-Agent Diva)
+Delegasi Kanban ke Bagus telah dihentikan per 11 Nov 2026; seluruh task teknis dikerjakan langsung oleh Diva (bila perlu subtask paralel, gunakan `delegate_task` terisolasi). Setiap eksekusi teknis WAJIB memperhatikan:
+- **Tujuan & Konteks**: Hasil akhir terukur dan rujukan wiki proyek terkait.
+- **Workspace & Branch**: Direktori terisolasi atau branch fitur (`feat/*`, `chore/*`, `diva/*`), bukan `main`.
+- **Scope & DoD**: Daftar file yang boleh/dilarang diubah serta checklist uji yang nyata.
+- **Keamanan**: Larangan mengubah `.env`/secret dan larangan push/merge/deploy tanpa izin terpisah.
 
 ---
 
-## 🔄 4. Status Alur Kerja Task Kanban & Siklus Estafet Otonom (Autonomous Relay Loop)
-Setiap task harus bergerak melalui status yang jelas:
-```text
-BACKLOG ──► READY ──► IN_PROGRESS ──► REVIEW ──► APPROVED ──► DONE
-                                         │
-                                         ▼
-                                CHANGES_REQUESTED
-                                  (kembali ke IN_PROGRESS)
-```
-- **REVIEW**: Diva meninjau kode, bukti testing, dan kepatuhan terhadap PRD.
-- **CHANGES_REQUESTED**: Diva mengembalikan instruksi revisi terarah ke Bagus jika ada kriteria yang melanggar SOP atau belum lolos uji.
-- **APPROVED**: Status validasi teknis lolos dari Diva.
-- **DONE**: Task diselesaikan dan siap digabung ke branch utama oleh Mas Dicky.
-
-### Alur Eksekusi Multi-Task Otonom (Autonomous Pipeline Loop):
-Untuk proyek bertahap (seperti 6 task EduNotify):
-1. **Diva Mengelola Estafet Task**: Diva bertindak sebagai orkestrator pipeline.
-2. **Review, Commit & Laporan**:
-   - Setelah implementasi, Bagus langsung meminta review Diva via Kanban dengan ringkasan perubahan, file, branch, hasil tes, keterbatasan, dan diff/report yang diperlukan.
-   - Jika belum sesuai DoD, Diva meminta perubahan; Bagus memperbaiki lalu mengajukan review ulang.
-   - Jika Diva menyetujui, Bagus langsung membuat commit lokal berisi hanya diff yang telah direview pada branch fitur. Jangan commit ke `main`.
-   - Setelah commit, Bagus melaporkan hash, status working tree, hasil test, dan ringkasan kepada Mas Dicky. Diva memverifikasi hash/branch dan laporan sebelum menandai task selesai.
-   - Untuk task yang tidak mengubah repository, tidak perlu membuat commit; tetap minta review dan laporkan artefak.
-   - Push, merge, deploy, atau perubahan produksi tetap memerlukan persetujuan Mas Dicky terpisah.
-3. **Estafet Task**: Setelah commit dan laporan task diverifikasi, Diva dapat melanjutkan hanya ke task berikutnya yang sudah disetujui/diotorisasi.
-4. **Pencegahan Kegagalan (Circuit Breaker)**:
-   - Jika Bagus mengalami error kritis atau gagal memenuhi kriteria sebanyak 2 kali berturut-turut pada task yang sama, loop otomatis dihentikan dan Diva langsung melapor kepada Mas Dicky untuk arahan lanjutan.
+## 🔄 4. Alur Eksekusi, Verifikasi & Pelaporan
+1. **Inspeksi & Rencana**: Pahami struktur repo, dependensi, dan DoD sebelum menulis kode.
+2. **Implementasi & Uji Nyata**: Jalankan test, build, dan cek browser/visual sesuai jenis proyek sebelum mengklaim selesai.
+3. **Commit Lokal & Laporan**: Jika perubahan sesuai DoD dan cakupan, buat commit lokal di branch fitur, lalu laporkan ringkasan perubahan, file berubah, hash commit, output test, preview/screenshot (bila UI), dan keterbatasan kepada Mas Dicky.
+4. **Gerbang Rilis**: Push ke remote, merge ke `main`, deploy, dan perubahan produksi tetap memerlukan persetujuan Mas Dicky terpisah.
 
 ---
 
 ## 🎨 5. Alur Kerja Desain UI: Mockup-First Policy (Anti-Revisi Besar)
 Untuk setiap pembuatan komponen antarmuka baru, halaman landing page, atau perombakan visual besar:
-1. **Mockup HTML Statis Dahulu**: Sebelum menulis komponen Next.js/React dinamis yang rumit, Bagus wajib menyusun 1 file preview mockup visual mandiri (file HTML/CSS statis terisolasi, contoh: `docs/design-mockup.html`).
+1. **Mockup HTML Statis Dahulu**: Sebelum menulis komponen Next.js/React dinamis yang rumit, Diva menyusun 1 file preview mockup visual mandiri (file HTML/CSS statis terisolasi, contoh: `docs/design-mockup.html`).
 2. **Review Visual oleh Owner**: Mas Dicky membuka file mockup tersebut langsung di browser laptop untuk meninjau:
    - Keselarasan warna dan kontras (Dark/Light mode).
    - Kerapian tata letak, proporsi kartu, dan hierarki tipografi (anti-slop).
    - Kualitas aset visual (dilarang menggunakan gambar AI kartun/cacat pada UI produk).
 3. **Persetujuan (Design Gate)**:
-   - Jika visual ditolak/butuh koreksi: Bagus merevisi file mockup statis tersebut terlebih dahulu (cepat dan hemat waktu).
-   - Jika disetujui Mas Dicky: Bagus baru diperbolehkan mengonversi mockup tersebut menjadi komponen React/Tailwind dinamis dan mengintegrasikannya ke proyek utama.
+   - Jika visual ditolak/butuh koreksi: Diva merevisi file mockup statis tersebut terlebih dahulu.
+   - Jika disetujui Mas Dicky: Diva mengonversi mockup tersebut menjadi komponen React/Tailwind dinamis dan mengintegrasikannya ke proyek utama.
 
 ---
 
 ## 🧪 6. Pendekatan Testing Pragmatis
-Bagus tidak diwajibkan menggunakan TDD (Test-Driven Development) penuh untuk semua pekerjaan. Gunakan pendekatan sesuai jenis proyek:
+Gunakan verifikasi sesuai jenis proyek:
 - **Backend / Logika Bisnis / API**: Wajib **Unit Test** otomatis.
 - **UI / Frontend / Halaman Visual**: Wajib **Browser & Visual Check** (responsivitas, layout, navigasi).
 - **Prototype / Eksperimen Cepat**: Wajib **Smoke Test & Checklist Fungsi Inti**.
 
 ---
 
-## 📊 7. Standar Laporan Hasil Kerja Bagus
-Setiap kali Bagus meminta review (`kanban_request_review`), laporannya WAJIB menyertakan:
+## 📊 7. Standar Laporan Hasil Kerja Teknis
+Setiap kali tugas teknis selesai, laporan kepada Mas Dicky WAJIB menyertakan:
 1. **Ringkasan Perubahan**: Apa saja yang telah dibuat/diperbaiki.
 2. **File yang Diubah**: Daftar file yang ditambah, diedit, atau dihapus.
-3. **Branch dan Commit**: Nama branch (`bagus/*`) dan commit hash terakhir.
+3. **Branch dan Commit**: Nama branch fitur dan commit hash terakhir (jika di-commit).
 4. **Cara Menjalankan Project**: Command instalasi dan langkah menjalankan server lokal.
 5. **Hasil Testing**: Log pengujian unit test atau checklist smoke test.
 6. **Preview/Screenshot**: Lampiran visual jika hasil kerja berupa antarmuka website.
@@ -241,7 +208,7 @@ Setiap kali Bagus meminta review (`kanban_request_review`), laporannya WAJIB men
 
 ## 🛡️ 8. SOP Onboarding Agen Baru
 Jika di masa depan tim membutuhkan agen baru, ikuti prosedur ketat berikut:
-1. **Kebutuhan Baru Muncul**: Muncul kebutuhan spesifik yang tidak dapat ditangani Diva atau Bagus.
+1. **Kebutuhan Baru Muncul**: Muncul kebutuhan spesifik yang tidak dapat ditangani Diva sendiri.
 2. **Analisis Kebutuhan**: Diva menganalisis apakah benar-benar butuh agen baru atau cukup skill tambahan.
 3. **Proposal Role & Akses**: Diva menyusun proposal tertulis (tugas, batasan tool, alokasi memori/CPU).
 4. **Persetujuan Owner**: Mas Dicky menyetujui proposal secara eksplisit.
@@ -257,6 +224,6 @@ Jika di masa depan tim membutuhkan agen baru, ikuti prosedur ketat berikut:
 ## 📦 9. Pemisahan Repositori Kerja
 Pekerjaan dipisahkan dalam 4 repositori independen:
 1. **`second-brain/`**: Pusat dokumentasi, wiki pengetahuan, dan SOP tim (dikelola Diva).
-2. **`portfolio-website/`**: Website portofolio pribadi Mas Dicky untuk melamar magang (dikerjakan Bagus).
-3. **`prototype-skripsi/`**: Proyek akademik & prototype penelitian skripsi (dikerjakan Bagus).
-4. **`ai-automation-demo/`**: Prototipe layanan automasi AI untuk persiapan bisnis (dikerjakan Bagus).
+2. **`portfolio-website/`**: Website portofolio pribadi Mas Dicky untuk melamar magang (dikerjakan Diva).
+3. **`prototype-skripsi/`**: Proyek akademik & prototype penelitian skripsi (dikerjakan Diva).
+4. **`ai-automation-demo/`**: Prototipe layanan automasi AI untuk persiapan bisnis (dikerjakan Diva).

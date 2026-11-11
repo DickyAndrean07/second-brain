@@ -28,7 +28,7 @@ Ide-ide pokok, kerangka berpikir, teori, dan topik yang berkembang secara akumul
 - [[wiki/concepts/ai-agent-vs-chatbot|AI Agent vs Chatbot]] — Perbedaan fundamental antara sistem reaktif cloud (ChatGPT) dan sistem otonom proaktif 24/7 di perangkat lokal/VPS.
 - [[wiki/concepts/sandbox-security|Sandbox Security]] — Strategi isolasi akun, pembatasan folder per-agen, dan review *human-in-the-loop* untuk memitigasi sifat AI yang probabilistik.
 - [[wiki/concepts/agent-memory-architecture|Agent Memory Architecture]] — Tiga lapisan memori: file internal Hermes (short-term), graf Obsidian (long-term), dan LLM Wiki (knowledge/source of truth).
-- [[wiki/concepts/multi-agent-system|Multi-Agent System]] — Diva dan Bagus masih aktif; Dicky mempertimbangkan menghapus Bagus tetapi belum memutuskan. Enam skill teknis Hub dipasang untuk Diva; task Agrumea masih review.
+- [[wiki/concepts/multi-agent-system|Multi-Agent System]] — Tim dikonsolidasikan menjadi 1 agen aktif (Diva) setelah profil `web-dev-bagus` dihapus (11 Nov 2026); Diva menangani asisten harian, Second Brain, dan task teknis langsung memakai 6 skill Hub + skill proyek tersisa.
 - [[wiki/concepts/skill-as-sop|Skill as SOP]] — Standarisasi instruksi repetitif menjadi modul SOP yang terstruktur dan dapat dipanggil kapan saja.
 - [[wiki/concepts/mission-control|Mission Control]] — Portal operasional tim AI yang menggabungkan visualisasi status live (Office 2D/3D), Kanban board, calendar schedule, dan token analytics.
 - [[wiki/concepts/model-context-protocol|Model Context Protocol (MCP)]] — Protokol universal standar industri yang menghubungkan AI Agent dengan berbagai aplikasi dan tools pihak ketiga.
