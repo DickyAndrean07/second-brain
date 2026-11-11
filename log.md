@@ -11,6 +11,10 @@ Setiap entri diawali dengan prefix `## [YYYY-MM-DD] action | Title` agar mudah d
 
 ---
 
+## [2026-11-11] feat | Sinkron Koreografi Reveal & 10-Jar Orbital Marquee Agrumea
+- **Target Files**: [[wiki/projects/agrumea-replication-test.md]] (workspace proyek: `agrumea-replica/docs/design-mockup.html`, `assets/{pera,smeralda,mennulata}-jar.png`, `assets/sources.json`, `docs/check-{mockup,links,motion}.mjs`)
+- **Highlights**: Merevisi mockup Agrumea via Codex CLI + patch tilt marquee `10deg` agar setelah sapuan oranye 46%/62% seluruh header (`MENU` split pill + lingkaran oranye, logo slide-up), kurva marun, teks melingkar rotasi `-18deg → 0deg`, 10 toples lengkap dengan depth blur/brightness, *inertia wheel/drag*, dan *mouse parallax* muncul dan bergerak serempak seperti situs asli. Seluruh 3 script Playwright dan cek live `127.0.0.1:8000` lulus.
+
 ## [2026-11-11] feat | Tambah Preloader Matter.js Agrumea via Codex CLI
 - **Target Files**: [[wiki/projects/agrumea-replication-test.md]] (workspace proyek: `agrumea-replica/docs/design-mockup.html`, `assets/matter.min.js`, `assets/preloader-fruits.js`, `assets/sources.json`, `docs/check-links.mjs`, `docs/check-motion.mjs`)
 - **Highlights**: Menginspeksi komponen live `SiteFruitLoaderIntro` Agrumea, membundel Matter.js dan 11 SVG buah secara offline, lalu menambahkan preloader penuh (counter `0%`–`100%`, 22 buah jatuh dengan fisika, sapuan panel oranye penutup) melalui 1 eksekusi Codex CLI. Seluruh script check dan uji live `127.0.0.1:8000` lulus; menunggu review ulang Mas Dicky via Termius.
