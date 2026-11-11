@@ -11,6 +11,10 @@ Setiap entri diawali dengan prefix `## [YYYY-MM-DD] action | Title` agar mudah d
 
 ---
 
+## [2026-11-10] decision | Prioritas Bukti Visual di Atas Optimasi Storage
+- **Target Files**: [[wiki/projects/visual-engine.md]], [[index.md]]
+- **Highlights**: Mas Dicky memilih agar inspeksi awal mengumpulkan screenshot secukupnya untuk menjelaskan section dan transisi, tanpa menjadikan penghematan storage sebagai batas utama. Optimasi volume/penyimpanan ditunda sampai kualitas hasil inspeksi memuaskan; beban waktu/CPU dan budget operasional tetap perlu dipantau.
+
 ## [2026-11-10] decision | Review Diva, Commit Branch, dan Laporan Bagus
 - **Target Files**: [[AGENTS.md]], `~/.hermes/profiles/web-dev-bagus/SOUL.md`, [[index.md]]
 - **Highlights**: Mas Dicky menetapkan alur wajib: Bagus segera meminta review Diva setelah implementasi; jika sesuai DoD, Bagus membuat commit lokal di branch fitur dan mengirim hash, test, serta laporan kepada Mas Dicky. Jika belum sesuai, revisi dan ajukan ulang. Push, merge, deploy, dan perubahan produksi tetap memerlukan persetujuan owner terpisah.
