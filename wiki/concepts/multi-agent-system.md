@@ -2,7 +2,7 @@
 type: concept
 title: "Multi-Agent System"
 created: 2026-10-22
-updated: 2026-10-22
+updated: 2026-11-11
 tags:
   - concept/ai-team
   - concept/multi-agent
@@ -56,6 +56,10 @@ graph TD
 - **Lead Agent**: Menyusun rangkuman tujuan dan mendelegasikan ke divisi teknis.
 - **Lead Engineer Agent**: Membuat *product specification*, *implementation plan*, dan melakukan review hasil coding.
 - **[[wiki/entities/opencode|OpenCode]]**: Mengeksekusi penulisan kode, menjalankan dev server, testing unit, dan memperbaiki bug (*self-healing code loop*).
+
+## Status Tim Mas Dicky (11 Nov 2026)
+- Profil aktif saat ini masih Diva + Bagus (`web-dev-bagus`). Mas Dicky **berencana** menghapus Bagus karena merasa perannya belum terlalu berguna, tetapi belum memerintahkan penghapusan. Jangan menghapus profil, data, atau worktree sebelum keputusan eksplisit dan handoff task Agrumea `t_f9b58745` yang masih review.
+- Untuk meningkatkan kemampuan teknis Diva, 6 skill dari Hub skills.sh diinstal: `antislop`, `antislop-ui`, `diagnosing-bugs`, `frontend-design`, `gsap-scrolltrigger`, `web-design-guidelines`. Semua instalasi lulus scanner SAFE dan aktif menurut CLI Diva. Setelah instalasi, daftar Hub CLI Bagus juga menampilkan enam nama yang sama; jangan asumsikan keduanya terisolasi untuk Hub skills. Identitas/peran model dan memori tidak berubah.
 
 ## 🧩 Hubungan dengan Konsep Lain
 - Membutuhkan: [[wiki/concepts/sandbox-security]] — setiap agent memiliki folder terisolasi di Google Drive.

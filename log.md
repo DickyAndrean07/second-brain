@@ -11,6 +11,10 @@ Setiap entri diawali dengan prefix `## [YYYY-MM-DD] action | Title` agar mudah d
 
 ---
 
+## [2026-11-11] skill | Enam Skill Teknis Hub untuk Diva; Rencana Pensiun Bagus Belum Final
+- **Target Files**: [[wiki/concepts/multi-agent-system.md]], [[index.md]]
+- **Highlights**: Sesuai permintaan Mas Dicky, instal `antislop`, `antislop-ui`, `diagnosing-bugs`, `frontend-design`, `gsap-scrolltrigger`, dan `web-design-guidelines` dari skills.sh. Enam instalasi lulus scanner SAFE dan aktif di profil Diva; CLI Bagus juga menampilkan keenam skill Hub. Rencana menghapus Bagus dicatat sebagai belum final; profil dan task Agrumea review tidak disentuh.
+
 ## [2026-11-11] review | Arsip Evidence Agrumea Diperbaiki, Masih Menunggu Verdict
 - **Target Files**: [[wiki/projects/agrumea-replication-test.md]], [[index.md]]
 - **Highlights**: Review putaran 1 menemukan arsip evidence awal kehilangan screenshot rujukan. Bagus memperbaiki arsip pada task sama `t_f9b58745`; cek mandiri Diva: 48/48 link route matrix, 12/12 rujukan wheel screenshot, CRC dan hash valid. Status masih review, belum commit/push, dan sign-off visual owner belum diberikan.
