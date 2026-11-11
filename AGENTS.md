@@ -156,12 +156,13 @@ Agar tidak terjadi tumpang tindih data:
 
 ---
 
-## 📋 3. Standar Task Teknis Langsung (Single-Agent Diva)
-Delegasi Kanban ke Bagus telah dihentikan per 11 Nov 2026; seluruh task teknis dikerjakan langsung oleh Diva (bila perlu subtask paralel, gunakan `delegate_task` terisolasi). Setiap eksekusi teknis WAJIB memperhatikan:
+## 📋 3. Standar Task Teknis Langsung (Single-Agent Diva & Codex CLI)
+Delegasi Kanban ke Bagus telah dihentikan per 11 Nov 2026; seluruh task teknis dikerjakan langsung oleh Diva (bila perlu memakai OpenAI Codex CLI di `~/.local/bin/codex` atau `delegate_task`). Setiap eksekusi teknis WAJIB memperhatikan:
+- **Batas 1 Pekerjaan Sekaligus (Aturan VPS)**: Karena kapasitas VPS 2 vCPU / 3.6 GiB RAM, jalankan maksimal **1 pekerjaan coding aktif dalam satu waktu**. Dilarang menjalankan beberapa proses Codex CLI paralel atau menjalankannya bersamaan dengan `npm run build`, dev server berat, atau Playwright.
 - **Tujuan & Konteks**: Hasil akhir terukur dan rujukan wiki proyek terkait.
-- **Workspace & Branch**: Direktori terisolasi atau branch fitur (`feat/*`, `chore/*`, `diva/*`), bukan `main`.
-- **Scope & DoD**: Daftar file yang boleh/dilarang diubah serta checklist uji yang nyata.
-- **Keamanan**: Larangan mengubah `.env`/secret dan larangan push/merge/deploy tanpa izin terpisah.
+- **Workspace & Branch**: Direktori terisolasi atau branch fitur (`feat/*`, `chore/*`, `diva/*`), bukan `main` (wajib repo Git saat menjalankan Codex CLI).
+- **Scope & DoD**: Daftar file yang boleh/dilarang diubah serta checklist uji yang nyata; selalu audit `git diff` hasil Codex CLI sebelum commit.
+- **Keamanan**: Larangan mengubah `.env`/secret, larangan membagikan token/login, dan larangan push/merge/deploy tanpa izin terpisah.
 
 ---
 

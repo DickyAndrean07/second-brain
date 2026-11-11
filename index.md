@@ -39,6 +39,7 @@ Ide-ide pokok, kerangka berpikir, teori, dan topik yang berkembang secara akumul
 Orang, organisasi, tools, aplikasi, framework, dan perangkat lunak penting:
 
 - [[wiki/entities/hermes-agent|Hermes Agent]] — Framework sistem AI Agent otonom dari Nous Research yang berjalan di VPS/lokal.
+- [[wiki/entities/codex-cli|Codex CLI (@openai/codex)]] — Agen coding CLI terpasang di `/home/ubuntu/.local/bin/codex` (`0.167.1`); wajib berjalan maksimal 1 pekerjaan aktif sekaligus di VPS, login terpisah via `codex login --device-auth`.
 - [[wiki/entities/opencode|OpenCode]] — Framework AI open-source untuk rekayasa perangkat lunak otonom (coding, testing, bug fixing).
 - [[wiki/entities/obsidian|Obsidian]] — Aplikasi basis pengetahuan berbasis Markdown lokal dengan bidirectional links untuk memori jangka panjang dan LLM Wiki.
 - [[wiki/entities/google-workspace-cli|Google Workspace CLI (GWS CLI)]] — Perangkat baris perintah untuk interaksi agent dengan Google Drive dan Google Sheets.

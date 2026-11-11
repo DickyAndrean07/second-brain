@@ -11,6 +11,10 @@ Setiap entri diawali dengan prefix `## [YYYY-MM-DD] action | Title` agar mudah d
 
 ---
 
+## [2026-11-11] setup | Instalasi Codex CLI & Aturan 1 Pekerjaan Sekaligus
+- **Target Files**: [[AGENTS.md]], [[wiki/entities/codex-cli.md]], [[index.md]], `~/.hermes/profiles/diva/SOUL.md`, `memories/MEMORY.md`
+- **Highlights**: Memasang `@openai/codex` (`codex-cli 0.167.1`) ke `/home/ubuntu/.local/bin/codex` dan mengaktifkan skill `codex` di Diva. Menambahkan aturan wajib maksimal 1 pekerjaan coding/Codex CLI aktif sekaligus di VPS (2 vCPU / 3.6 GiB RAM) agar tidak tumpang tindih dengan build atau Playwright. Codex CLI masih berstatus belum login (`Not logged in`), menunggu `codex login --device-auth` dari Mas Dicky.
+
 ## [2026-11-11] decision | Preview Web/Mockup via Localhost VPS + Termius (Tanpa ZIP)
 - **Target Files**: [[AGENTS.md]], [[wiki/entities/termius.md]], [[index.md]], `memories/USER.md`
 - **Highlights**: Mas Dicky menetapkan agar preview web atau mockup setelah selesai langsung dijalankan di server lokal VPS (`127.0.0.1:<port>`) sehingga bisa dicek lewat Termius port forwarding di browser laptop, tanpa mengirim file ZIP ke Telegram.
