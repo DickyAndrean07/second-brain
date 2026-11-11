@@ -11,6 +11,10 @@ Setiap entri diawali dengan prefix `## [YYYY-MM-DD] action | Title` agar mudah d
 
 ---
 
+## [2026-11-11] decision | Koreksi Visi Visual Engine: Referensi Scrollytelling untuk Orderan Web
+- **Target Files**: [[wiki/projects/visual-engine.md]], [[index.md]]
+- **Highlights**: Mas Dicky menegaskan Visual Engine ditujukan untuk memeriksa referensi web dengan scroll motion/scrollytelling, lalu berdiskusi tentang adaptasi konten dan section untuk klien. Inspeksi browser manual oleh Diva membantu menemukan celah, bukan alasan memarkir engine atau mereduksinya menjadi daftar section statis. Catat kebutuhan evidence timeline preloader→reveal→wheel/scroll→state per section; belum ada instruksi mengubah kode engine.
+
 ## [2026-11-11] feat | Sinkron Koreografi Reveal & 10-Jar Orbital Marquee Agrumea
 - **Target Files**: [[wiki/projects/agrumea-replication-test.md]] (workspace proyek: `agrumea-replica/docs/design-mockup.html`, `assets/{pera,smeralda,mennulata}-jar.png`, `assets/sources.json`, `docs/check-{mockup,links,motion}.mjs`)
 - **Highlights**: Merevisi mockup Agrumea via Codex CLI + patch tilt marquee `10deg` agar setelah sapuan oranye 46%/62% seluruh header (`MENU` split pill + lingkaran oranye, logo slide-up), kurva marun, teks melingkar rotasi `-18deg → 0deg`, 10 toples lengkap dengan depth blur/brightness, *inertia wheel/drag*, dan *mouse parallax* muncul dan bergerak serempak seperti situs asli. Seluruh 3 script Playwright dan cek live `127.0.0.1:8000` lulus.
