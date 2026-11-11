@@ -11,6 +11,10 @@ Setiap entri diawali dengan prefix `## [YYYY-MM-DD] action | Title` agar mudah d
 
 ---
 
+## [2026-11-11] progress | Status Verifikasi Tetap 24 Jam Setelah Pengajuan
+- **Target Files**: [[wiki/projects/usulan-ai-automation-magang-diskominfo-pt-gcs.md]], [[index.md]]
+- **Highlights**: Mas Dicky mengklarifikasi bahwa status portal masih Verifikasi tepat 24 jam setelah submit. Daftar publik tidak menyediakan tanggal/jam submit atau durasi SLA; belum cukup bukti untuk menyimpulkan ada kesalahan atau penolakan. Follow-up yang tepat adalah bertanya apakah ada data yang perlu dilengkapi jika status tidak bergerak.
+
 ## [2026-11-11] analysis | Perbandingan Status SEPEKAN Tidak Menentukan Urutan Pengajuan
 - **Target Files**: [[wiki/projects/usulan-ai-automation-magang-diskominfo-pt-gcs.md]], [[index.md]]
 - **Highlights**: Daftar publik menampilkan Dicky (row 35) pada Verifikasi, sementara row sesudahnya ada yang Selesai. Namun kolom publik mencantumkan tanggal kegiatan, bukan tanggal submit, sehingga tidak membuktikan urutan pengajuan atau penyebab perbedaan status. Alur resmi portal mencakup Verifikasi Data, Lengkapi Data, Persetujuan Litbang, dan langkah berikutnya; alasan spesifik tetap harus dikonfirmasi ke Bappeda/Litbang.
