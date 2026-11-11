@@ -176,10 +176,11 @@ Delegasi Kanban ke Bagus telah dihentikan per 11 Nov 2026; seluruh task teknis d
 ## 🎨 5. Alur Kerja Desain UI: Mockup-First Policy (Anti-Revisi Besar)
 Untuk setiap pembuatan komponen antarmuka baru, halaman landing page, atau perombakan visual besar:
 1. **Mockup HTML Statis Dahulu**: Sebelum menulis komponen Next.js/React dinamis yang rumit, Diva menyusun 1 file preview mockup visual mandiri (file HTML/CSS statis terisolasi, contoh: `docs/design-mockup.html`).
-2. **Review Visual oleh Owner**: Mas Dicky membuka file mockup tersebut langsung di browser laptop untuk meninjau:
+2. **Review Visual oleh Owner (Localhost VPS + Termius)**: Setelah diverifikasi, Diva menyalakan preview server lokal di VPS yang mengikat **`127.0.0.1:<port>`** (bukan `0.0.0.0`, cek readiness dulu) lalu memberi port & URL agar Mas Dicky melakukan **Termius port forwarding** dan meninjau langsung di browser laptop — **tidak perlu mengirim arsip ZIP**, kecuali diminta terpisah:
    - Keselarasan warna dan kontras (Dark/Light mode).
    - Kerapian tata letak, proporsi kartu, dan hierarki tipografi (anti-slop).
    - Kualitas aset visual (dilarang menggunakan gambar AI kartun/cacat pada UI produk).
+   - Matikan preview server lama yang sudah tidak dipakai agar RAM VPS tidak penuh.
 3. **Persetujuan (Design Gate)**:
    - Jika visual ditolak/butuh koreksi: Diva merevisi file mockup statis tersebut terlebih dahulu.
    - Jika disetujui Mas Dicky: Diva mengonversi mockup tersebut menjadi komponen React/Tailwind dinamis dan mengintegrasikannya ke proyek utama.
@@ -199,9 +200,9 @@ Setiap kali tugas teknis selesai, laporan kepada Mas Dicky WAJIB menyertakan:
 1. **Ringkasan Perubahan**: Apa saja yang telah dibuat/diperbaiki.
 2. **File yang Diubah**: Daftar file yang ditambah, diedit, atau dihapus.
 3. **Branch dan Commit**: Nama branch fitur dan commit hash terakhir (jika di-commit).
-4. **Cara Menjalankan Project**: Command instalasi dan langkah menjalankan server lokal.
+4. **Cara Menjalankan & Preview Lokal VPS**: Port `127.0.0.1:<port>` dan URL preview yang sudah aktif untuk Termius port forwarding (tanpa kirim ZIP), beserta perintah jalankan manual bila perlu.
 5. **Hasil Testing**: Log pengujian unit test atau checklist smoke test.
-6. **Preview/Screenshot**: Lampiran visual jika hasil kerja berupa antarmuka website.
+6. **Preview/Screenshot**: Lampiran visual seperlunya atau informasi rute yang bisa dibuka di preview lokal.
 7. **Error / Keterbatasan yang Masih Tersisa**: Catatan jujur mengenai hal-hal yang belum sempurna atau kendala yang dihadapi.
 
 ---

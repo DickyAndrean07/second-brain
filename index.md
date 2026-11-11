@@ -42,7 +42,7 @@ Orang, organisasi, tools, aplikasi, framework, dan perangkat lunak penting:
 - [[wiki/entities/opencode|OpenCode]] — Framework AI open-source untuk rekayasa perangkat lunak otonom (coding, testing, bug fixing).
 - [[wiki/entities/obsidian|Obsidian]] — Aplikasi basis pengetahuan berbasis Markdown lokal dengan bidirectional links untuk memori jangka panjang dan LLM Wiki.
 - [[wiki/entities/google-workspace-cli|Google Workspace CLI (GWS CLI)]] — Perangkat baris perintah untuk interaksi agent dengan Google Drive dan Google Sheets.
-- [[wiki/entities/termius|Termius]] — Klien SSH modern yang digunakan untuk mengakses VPS dan mengonfigurasi local port forwarding (port 9119, 5173, 3001).
+- [[wiki/entities/termius|Termius]] — Klien SSH dan local port forwarding ke VPS (9119, 5173, 3001, plus localhost preview web/mockup `127.0.0.1:<port>` agar tidak perlu kirim ZIP).
 - [[wiki/entities/openrouter|OpenRouter]] — Agregator API multi-model AI terpadu (menyediakan model gratis seperti Nemotron dan model komersial).
 - [[wiki/entities/ruang-mission-control|Ruang Mission Control]] — Portal operasional tim AI open-source berbasis visual Office 3D bertema lokal.
 - [[wiki/entities/rigorpilot|RigorPilot]] — Framework skill AI untuk mereplikasi kode riset paper ilmiah secara terukur (bounded execution) dari README repositori.

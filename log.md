@@ -11,6 +11,10 @@ Setiap entri diawali dengan prefix `## [YYYY-MM-DD] action | Title` agar mudah d
 
 ---
 
+## [2026-11-11] decision | Preview Web/Mockup via Localhost VPS + Termius (Tanpa ZIP)
+- **Target Files**: [[AGENTS.md]], [[wiki/entities/termius.md]], [[index.md]], `memories/USER.md`
+- **Highlights**: Mas Dicky menetapkan agar preview web atau mockup setelah selesai langsung dijalankan di server lokal VPS (`127.0.0.1:<port>`) sehingga bisa dicek lewat Termius port forwarding di browser laptop, tanpa mengirim file ZIP ke Telegram.
+
 ## [2026-11-11] refactor | Penghapusan Profil Bagus dan Konsolidasi ke Diva
 - **Target Files**: [[AGENTS.md]], [[wiki/concepts/multi-agent-system.md]], [[index.md]], `~/.hermes/profiles/diva/SOUL.md`, `memories/MEMORY.md`, `memories/USER.md`
 - **Highlights**: Atas keputusan Mas Dicky, empat skill HyperFrames & Media dilewati, 3 skill lokal proyek (`personal-portfolio-development`, `virtual-office-3d`, `vps-static-deployment-workflow`) disalin ke Diva, dan profil `web-dev-bagus` beserta wrapper alias-nya dihapus. Workspace `t_f9b58745` dan worktree Visual Engine tetap aman; seluruh task teknis kini dikerjakan langsung oleh Diva.
