@@ -11,6 +11,10 @@ Setiap entri diawali dengan prefix `## [YYYY-MM-DD] action | Title` agar mudah d
 
 ---
 
+## [2026-11-11] decision | Video Sebagai Bukti Utama Scrollytelling
+- **Target Files**: [[wiki/projects/visual-engine.md]], [[index.md]]
+- **Highlights**: Mas Dicky menyetujui fokus Visual Engine pada referensi scroll motion/scrollytelling dan mengusulkan video karena screenshot tidak menangkap alur gerak. Rekomendasi: cukup kirim URL, Diva/engine merekam sendiri read-only desktop/mobile; video pengguna opsional sebagai pembanding, video dipasangkan log input/timestamp dan keyframe per section. Playwright/FFmpeg tersedia, namun integrasi perekaman belum dibuat; jangan klaim sudah ada.
+
 ## [2026-11-11] decision | Koreksi Visi Visual Engine: Referensi Scrollytelling untuk Orderan Web
 - **Target Files**: [[wiki/projects/visual-engine.md]], [[index.md]]
 - **Highlights**: Mas Dicky menegaskan Visual Engine ditujukan untuk memeriksa referensi web dengan scroll motion/scrollytelling, lalu berdiskusi tentang adaptasi konten dan section untuk klien. Inspeksi browser manual oleh Diva membantu menemukan celah, bukan alasan memarkir engine atau mereduksinya menjadi daftar section statis. Catat kebutuhan evidence timeline preloader→reveal→wheel/scroll→state per section; belum ada instruksi mengubah kode engine.
