@@ -11,6 +11,10 @@ Setiap entri diawali dengan prefix `## [YYYY-MM-DD] action | Title` agar mudah d
 
 ---
 
+## [2026-11-11] project | Mulai Uji Rekonstruksi Agrumea Farm
+- **Target Files**: [[wiki/projects/agrumea-replication-test.md]], [[index.md]]
+- **Highlights**: Mas Dicky meminta replika seluruh halaman dan alur publik cabang `/en` Agrumea menggunakan Visual Engine dan menyatakan memiliki izin. Inventaris awal memuat homepage, katalog, produksi, experience, about, kontak, privacy, dan 10 detail produk. Tahap awal inspeksi + mockup HTML ditinjau owner sebelum implementasi penuh; tidak menganggap capture awal sebagai semua state, dan tidak menyentuh transaksi/backend eksternal.
+
 ## [2026-11-11] progress | Status Verifikasi Tetap 24 Jam Setelah Pengajuan
 - **Target Files**: [[wiki/projects/usulan-ai-automation-magang-diskominfo-pt-gcs.md]], [[index.md]]
 - **Highlights**: Mas Dicky mengklarifikasi bahwa status portal masih Verifikasi tepat 24 jam setelah submit. Daftar publik tidak menyediakan tanggal/jam submit atau durasi SLA; belum cukup bukti untuk menyimpulkan ada kesalahan atau penolakan. Follow-up yang tepat adalah bertanya apakah ada data yang perlu dilengkapi jika status tidak bergerak.

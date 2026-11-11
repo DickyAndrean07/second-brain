@@ -1,0 +1,31 @@
+---
+type: project
+title: Agrumea Farm — Uji Rekonstruksi Website dengan Visual Engine
+created: 2026-11-11
+updated: 2026-11-11
+status: inspection-and-mockup
+tags: [visual-engine, web-reconstruction, scrollytelling, qa]
+---
+
+# Agrumea Farm — Uji Rekonstruksi Website
+
+## Mandat Mas Dicky (11 Nov 2026)
+- URL referensi: `https://www.agrumeafarm.it/en`.
+- Tujuan: satu proyek replika situs seakurat mungkin memakai evidence Visual Engine. Mas Dicky menyatakan memiliki izin replikasi dari pemilik/klien; pernyataan ini belum diverifikasi secara independen.
+- Cakupan yang disepakati: seluruh halaman dan alur publik cabang `/en` yang dapat ditemukan dari navigasi situs, bukan hanya homepage; tidak mencakup akun privat, transaksi eksternal, atau backend produksi tanpa izin dan spesifikasi terpisah.
+- Workflow: Bagus menginspeksi memakai branch fitur Visual Engine `bagus/visual-engine-wheel-content-inspection` pada commit `b0661b0` (belum berada di `main`), Diva memeriksa evidence. Untuk pekerjaan visual besar, mockup HTML terisolasi harus ditinjau Mas Dicky sebelum implementasi multi-halaman.
+- Tidak ada klaim pixel-perfect/identik sampai dibandingkan pada desktop/mobile dan interaksi nyata. Screenshot/document coverage tidak otomatis mencakup semua state UI.
+
+## Inventaris awal (bukan bukti coverage lengkap)
+- Homepage `/en`: wheel-driven slider produk, dokumen satu viewport (scrollY tetap 0 pada uji awal).
+- Top-level links: `/en/dispensa` (katalog), `/en/produzione`, `/en/experience`, `/en/chi-siamo`, `/en/contatti`, `/en/privacy`.
+- Dari katalog, 10 rute detail produk: `marmellata_arancia`, `fregole_bacche`, `gelsi_neri`, `pera_cannella`, `smeralda`, `mennulata`, `smeraldo`, `caponata`, `pestorosso`, `cipolla` di bawah `/en/dispensa/`.
+- Inventaris rute diambil dari tautan internal yang teramati; Bagus wajib memvalidasi rute, state, CTA, footer, dan navigasi untuk cakupan final. Menu mungkin menyembunyikan state tambahan; catat secara terpisah bila belum diuji.
+
+## Gerbang pengerjaan
+1. **Inspeksi dan mockup**: capture read-only route utama, wheel timeline homepage, struktur katalog/detail, bukti visual desktop/mobile, susun daftar fidelity gaps, dan buat mockup HTML mandiri untuk homepage/header/produk. Jangan klaim ini sebagai situs selesai.
+2. **Persetujuan visual Mas Dicky**: review mockup dan koreksi arah. Tanpa ini, jangan implementasi multi-halaman.
+3. **Implementasi dan verifikasi**: lanjut setelah sign-off, buat website lokal di repo/proyek tersendiri; uji route dan interaksi, bandingkan visual/motion dengan bukti, review Diva, commit branch fitur. Push/merge/deploy memerlukan izin terpisah.
+
+## Rujukan internal
+- [[wiki/projects/visual-engine]] — bukti inspeksi Agrumea awal dan keterbatasan pengukuran.
