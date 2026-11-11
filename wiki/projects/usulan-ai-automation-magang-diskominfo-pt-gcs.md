@@ -34,7 +34,7 @@ Dokumen referensi eksplorasi usulan sistem berbasis **Web Development** dan **AI
 > **"PENERAPAN AI AUTOMATION UNTUK OPTIMALISASI LAYANAN DIGITAL DAN MONITORING KEAMANAN SPBE PADA DINAS KOMUNIKASI DAN INFORMATIKA KABUPATEN GRESIK"**
 - **Fungsi**: Digunakan pada kolom form *Judul Kegiatan* portal SEPEKAN Bappeda Gresik dan sampul dokumen proposal magang/PKL.
 - **Cakupan Payung**: Mengakomodasi 2 pilar kebutuhan utama Diskominfo: Optimalisasi Layanan Digital (Aptika / Lapor GUS & Service Desk) serta Monitoring Keamanan SPBE (Persandian / CSIRT Subdomain Guard).
-- **Status Pengajuan SEPEKAN (11 Nov 2026)**: Menurut update Mas Dicky, pengajuan di portal kini berada pada tahap **Verifikasi**. Tahap ini belum berarti ACC/diterima; hasil verifikasi masih ditunggu.
+- **Status Pengajuan SEPEKAN (11 Nov 2026)**: Daftar publik resmi mencantumkan pengajuan M. Dicky Andrean di baris 35 dengan Perihal berupa judul proposal yang sama dan status **Verifikasi** (`https://sepekan.gresikkab.go.id/pengajuan/6`). Daftar itu juga memperlihatkan format Perihal pemohon lain bervariasi, dari “pengajuan magang” sampai judul proposal panjang. Jadi judul proposal tidak tampak sebagai kesalahan format; status Verifikasi belum berarti ACC/diterima.
 
 ### 1. AI Subdomain Guard & Visual Deface Inspector (Cybersecurity AI) ⭐ [Rekomendasi Utama]
 - **Latar Belakang Masalah**:

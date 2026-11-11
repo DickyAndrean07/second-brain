@@ -11,6 +11,11 @@ Setiap entri diawali dengan prefix `## [YYYY-MM-DD] action | Title` agar mudah d
 
 ---
 
+## [2026-11-11] verification | Perihal SEPEKAN Dicky Terlihat di Daftar Publik
+- **Target Files**: [[wiki/projects/usulan-ai-automation-magang-diskominfo-pt-gcs.md]], [[index.md]]
+- **Highlights**: Daftar publik SEPEKAN menampilkan M. Dicky Andrean (baris 35) dengan Perihal judul proposal magang yang sama dan status Verifikasi. Contoh pemohon lain menggunakan Perihal generik maupun judul proposal panjang; tidak ada indikasi format Perihal Dicky salah. Status Verifikasi bukan keputusan akhir.
+- **Source**: `https://sepekan.gresikkab.go.id/pengajuan/6`
+
 ## [2026-11-11] progress | Pengajuan SEPEKAN Masuk Tahap Verifikasi
 - **Target Files**: [[wiki/projects/usulan-ai-automation-magang-diskominfo-pt-gcs.md]], [[index.md]]
 - **Highlights**: Mas Dicky menginformasikan bahwa status pengajuan magang di portal SEPEKAN sekarang berada pada tahap Verifikasi. Belum ada konfirmasi ACC/diterima.
