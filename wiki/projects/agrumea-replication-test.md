@@ -3,7 +3,7 @@ type: project
 title: Agrumea Farm — Uji Rekonstruksi Website dengan Visual Engine
 created: 2026-11-11
 updated: 2026-11-11
-status: inspection-and-mockup
+status: mockup-under-review
 tags: [visual-engine, web-reconstruction, scrollytelling, qa]
 ---
 
@@ -26,6 +26,11 @@ tags: [visual-engine, web-reconstruction, scrollytelling, qa]
 1. **Inspeksi dan mockup**: capture read-only route utama, wheel timeline homepage, struktur katalog/detail, bukti visual desktop/mobile, susun daftar fidelity gaps, dan buat mockup HTML mandiri untuk homepage/header/produk. Jangan klaim ini sebagai situs selesai.
 2. **Persetujuan visual Mas Dicky**: review mockup dan koreksi arah. Tanpa ini, jangan implementasi multi-halaman.
 3. **Implementasi dan verifikasi**: lanjut setelah sign-off, buat website lokal di repo/proyek tersendiri; uji route dan interaksi, bandingkan visual/motion dengan bukti, review Diva, commit branch fitur. Push/merge/deploy memerlukan izin terpisah.
+
+## Progress 11 Nov 2026 — Handoff Review
+- Bagus mengirim task `t_f9b58745` untuk review Diva: 17 rute publik unik `/en` diinspeksi melalui 22 capture Visual Engine (17 desktop, 5 mobile) dan 78 screenshot evidence; route matrix dan design system tersimpan di workspace task `/home/ubuntu/.hermes/kanban/workspaces/t_f9b58745/`.
+- Proyek mockup terpisah `agrumea-replica/` berisi preview interaktif **tiga screen saja**: Home dengan wheel jar, Pantry, Orange detail; menu desktop/mobile. Arsip preview offline tersedia di attachment task. Ini bukan replika multi-halaman final; ada 7 jar per preview (sumber 10), font Typekit belum dibundel, dan interaksi touch/gallery/IT/Shop belum diuji.
+- Diva menjalankan ulang browser check desktop/mobile (wheel, menu, navigasi, gambar lokal) tanpa JS errors/non-GET requests pada mockup, memeriksa screenshot sumber vs mockup, metadata 22 capture HTTP 200, dan integritas arsip. Review Kanban masih berlangsung, belum ada commit. Sign-off visual Mas Dicky tetap gerbang sebelum implementasi penuh.
 
 ## Rujukan internal
 - [[wiki/projects/visual-engine]] — bukti inspeksi Agrumea awal dan keterbatasan pengukuran.

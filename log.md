@@ -11,6 +11,10 @@ Setiap entri diawali dengan prefix `## [YYYY-MM-DD] action | Title` agar mudah d
 
 ---
 
+## [2026-11-11] review | Handoff Inspeksi dan Mockup Agrumea
+- **Target Files**: [[wiki/projects/agrumea-replication-test.md]], [[index.md]]
+- **Highlights**: Bagus mengajukan review task `t_f9b58745`: 17 route unik, 22 capture Visual Engine dan 78 screenshot, mockup interaktif 3 screen serta arsip offline. Diva mengulang browser check desktop/mobile, memeriksa screenshot sumber/mockup dan arsip, tanpa menyebut situs penuh telah selesai. Status masih review; sign-off visual Dicky wajib sebelum implementasi semua route.
+
 ## [2026-11-11] project | Mulai Uji Rekonstruksi Agrumea Farm
 - **Target Files**: [[wiki/projects/agrumea-replication-test.md]], [[index.md]]
 - **Highlights**: Mas Dicky meminta replika seluruh halaman dan alur publik cabang `/en` Agrumea menggunakan Visual Engine dan menyatakan memiliki izin. Inventaris awal memuat homepage, katalog, produksi, experience, about, kontak, privacy, dan 10 detail produk. Tahap awal inspeksi + mockup HTML ditinjau owner sebelum implementasi penuh; tidak menganggap capture awal sebagai semua state, dan tidak menyentuh transaksi/backend eksternal.
