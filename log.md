@@ -11,6 +11,10 @@ Setiap entri diawali dengan prefix `## [YYYY-MM-DD] action | Title` agar mudah d
 
 ---
 
+## [2026-11-12] decision | Slot Magang PT GCS Diberikan ke Teman
+- **Target Files**: [[wiki/projects/usulan-ai-automation-magang-diskominfo-pt-gcs.md]], [[index.md]]
+- **Highlights**: Mas Dicky melepas slot magang PT GCS ke temannya. PT GCS tidak lagi menjadi cadangan aktif; prioritas tetap menunggu verifikasi SEPEKAN Diskominfo Gresik sambil mengaktifkan cadangan Diskominfo Lamongan (atau Diskominfo Jatim lewat SIMA prodi).
+
 ## [2026-11-12] status | Balasan Follow-Up Admin Bappeda Soal SEPEKAN
 - **Target Files**: [[wiki/projects/usulan-ai-automation-magang-diskominfo-pt-gcs.md]], [[index.md]]
 - **Highlights**: Admin Bappeda membalas pesan follow-up Dicky dengan arahan "Mohon ditunggu dan dicek secara berkala". Tidak ada indikasi berkas kurang/ditolak; disarankan balas sopan, cek portal berkala sampai Jumat 13 Nov, dan siapkan rencana cadangan (Diskominfo Lamongan / PT GCS) jika belum ACC jelang Senin 16 Nov.

@@ -22,7 +22,7 @@ Dokumen referensi eksplorasi usulan sistem berbasis **Web Development** dan **AI
 
 - **Profil Pengembang**: Sedang mendalami Web Development (Next.js, Drizzle ORM, PostgreSQL) dan AI Automation (LLM API via 9Router, Multimodal Vision, Agentic Workflow, Scraping/Worker).
 - **Kondisi Lapangan**:
-  - **PT Gresik Cipta Sejahtera (PT GCS)**: Sudah berstatus diterima. Perusahaan bergerak di bidang perdagangan, distribusi, dan logistik pupuk, bahan kimia, serta gas industri di lingkungan Petrokimia Gresik Group.
+  - **PT Gresik Cipta Sejahtera (PT GCS)**: Sebelumnya berstatus diterima, **per 12 Nov 2026 slotnya sudah diberikan Mas Dicky kepada temannya** (tidak lagi menjadi opsi cadangan aktif). Perusahaan bergerak di bidang perdagangan, distribusi, dan logistik pupuk, bahan kimia, serta gas industri di lingkungan Petrokimia Gresik Group.
   - **Diskominfo Kabupaten Gresik**: Instansi pengelola domain `gresikkab.go.id`, pusat data daerah, jaringan SPBE, dan persandian/keamanan siber (CSIRT) tingkat kabupaten.
 - **Tujuan**: Membangun sistem yang terpakai riil, memiliki nilai jual portofolio tinggi, dan selaras dengan target pembelajaran AI Automation.
 
@@ -34,7 +34,7 @@ Dokumen referensi eksplorasi usulan sistem berbasis **Web Development** dan **AI
 > **"PENERAPAN AI AUTOMATION UNTUK OPTIMALISASI LAYANAN DIGITAL DAN MONITORING KEAMANAN SPBE PADA DINAS KOMUNIKASI DAN INFORMATIKA KABUPATEN GRESIK"**
 - **Fungsi**: Digunakan pada kolom form *Judul Kegiatan* portal SEPEKAN Bappeda Gresik dan sampul dokumen proposal magang/PKL.
 - **Cakupan Payung**: Mengakomodasi 2 pilar kebutuhan utama Diskominfo: Optimalisasi Layanan Digital (Aptika / Lapor GUS & Service Desk) serta Monitoring Keamanan SPBE (Persandian / CSIRT Subdomain Guard).
-- **Follow-up Admin SEPEKAN (12 Nov 2026 sore)**: Mas Dicky sudah menghubungi Admin Litbang Bappeda via WhatsApp dan mendapat jawaban resmi: *"Mohon ditunggu dan dicek secara berkala. Apabila terdapat kendala lain silahkan menghubungi kami."* Artinya berkas masih dalam antrean pemeriksaan normal (tidak ada laporan kekurangan/penolakan). Langkah berikutnya: balas singkat sopan ("Baik, terima kasih informasinya Bapak/Ibu"), pantau portal berkala sampai **Jumat siang/sore 13 Nov**, lalu tanya ke kenalan Diskominfo Lamongan atau jaga opsi cadangan **PT GCS** (sudah diterima) bila rekomendasi belum terbit menjelang **Senin 16 Nov**. Jangan kirim ulang atau ubah data di SEPEKAN.
+- **Follow-up Admin SEPEKAN (12 Nov 2026 sore)**: Mas Dicky sudah menghubungi Admin Litbang Bappeda via WhatsApp dan mendapat jawaban resmi: *"Mohon ditunggu dan dicek secara berkala. Apabila terdapat kendala lain silahkan menghubungi kami."* Artinya berkas masih dalam antrean pemeriksaan normal (tidak ada laporan kekurangan/penolakan). Langkah berikutnya: balas singkat sopan ("Baik, terima kasih informasinya Bapak/Ibu"), pantau portal berkala sampai **Jumat siang/sore 13 Nov**, dan percepat pengecekan kuota ke kenalan di **Diskominfo Lamongan** (atau siapkan opsi cadangan lain seperti Diskominfo Jatim lewat SIMA/prodi) karena slot PT GCS sudah dilepas ke teman. Jangan kirim ulang atau ubah data di SEPEKAN.
 
 ### 1. AI Subdomain Guard & Visual Deface Inspector (Cybersecurity AI) ⭐ [Rekomendasi Utama]
 - **Latar Belakang Masalah**:
@@ -133,7 +133,7 @@ Dokumen referensi eksplorasi usulan sistem berbasis **Web Development** dan **AI
 
 | Parameter | Diskominfo Gresik (AI Subdomain Guard) | PT GCS (AI DO Parser / WA Agent) |
 | :--- | :--- | :--- |
-| **Status Approval** | Belum ada kepastian (perlu pengajuan surat) | **Sudah diterima** |
+| **Status Approval** | Menunggu verifikasi SEPEKAN (rencana mulai 16 Nov) | **Slot dilepas ke teman (12 Nov 2026)** |
 | **Urgensi Kebutuhan** | **Sangat Tinggi** (insiden peretasan judol live) | Sedang - Tinggi (efisiensi operasional gudang) |
 | **Peluang Terpakai Riil** | Sangat besar (diadopsi CSIRT/SPBE) | Besar (jika belum tercakup ERP SAP holding) |
 | **Kesesuaian Waktu (Skripsi/Warung)** | Ritme kerja fleksibel, waktu leluasa | Ritme industri logistik lebih padat |
@@ -168,7 +168,7 @@ Strategi komunikasi tatap muka: **Posisikan Diri Ingin Belajar & Meminta Arahan 
 
 ---
 
-## 📌 Rekomendasi Eksekusi
-1. **Amankan PT GCS**: Jangan tolak penerimaan PT GCS terlebih dahulu sebelum ada kepastian hitam di atas putih dari Diskominfo.
-2. **Pengajuan ke Diskominfo**: Bawa proposal ringkas 1-2 lembar berbasis usulan **AI Subdomain Guard** (menyertakan bukti live temuan cloaking judol di domain Pemkab) langsung ke bagian SPBE/Persandian.
-3. **Pilihan Final**: Jika Diskominfo menyetujui dalam tenggat waktu konfirmasi PT GCS, ambil Diskominfo; jika berbelit-belit atau kuota penuh, ambil PT GCS dengan mengajukan sistem AI Document Parser.
+## 📌 Rekomendasi Eksekusi (Diperbarui 12 Nov 2026)
+1. **Fokus utama — Diskominfo Gresik**: Pantau status SEPEKAN berkala setelah follow-up Admin Bappeda ("mohon ditunggu dan dicek secara berkala"); jangan ubah atau ajukan ulang tanpa arahan petugas.
+2. **Cadangan aktif — Diskominfo Lamongan / opsi lain**: Karena **slot PT GCS sudah diberikan ke teman**, segera minta teman menanyakan kuota WFO, bidang yang butuh IT, dan syarat Bapperida ke kenalannya di Diskominfo Lamongan (atau koordinasi dengan prodi bila perlu opsi lain seperti Diskominfo Jatim via SIMA).
+3. **Persiapan pertemuan mentor**: Jika ACC Diskominfo Gresik terbit, bawa proposal ringkas berbasis kebutuhan dinas (mis. **AI Subdomain Guard** atau **Lapor GUS AI Bridge**).
