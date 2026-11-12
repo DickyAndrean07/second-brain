@@ -11,6 +11,10 @@ Setiap entri diawali dengan prefix `## [YYYY-MM-DD] action | Title` agar mudah d
 
 ---
 
+## [2026-11-12] research | Eksplorasi Magang Diskominfo Lamongan
+- **Target Files**: [[wiki/projects/eksplorasi-magang-diskominfo-lamongan.md]], [[index.md]]
+- **Highlights**: Inspeksi read-only `lamongankab.go.id`, `diskominfo.lamongankab.go.id`, `csirt.lamongankab.go.id`, `spbe.lamongankab.go.id`, dan `bapperida.lamongankab.go.id`. Tercatat prosedur magang resmi Diskominfo Lamongan (WFO, cek kuota dulu via WA/email, kirim surat pengantar + proposal max H-14) serta temuan teknis dan 3 peluang proyek magang (Lapor Pak YES!/PPID, CSIRT/domain spoofing monitor, audit web OPD).
+
 ## [2026-11-12] status | Pengajuan PKL Diskominfo Masih Verifikasi
 - **Target Files**: [[wiki/projects/usulan-ai-automation-magang-diskominfo-pt-gcs.md]], [[index.md]]
 - **Highlights**: Dicky mengirim pengajuan Selasa sore 10 Nov 2026; Kamis siang 12 Nov status pada screenshot akun dan daftar publik masih Verifikasi, belum genap dua hari sejak pengiriman. Alasan/SLA tidak diketahui; karena rencana mulai Senin 16 Nov, bila belum berubah Jumat pagi 13 Nov sarankan konfirmasi kelengkapan/progres ke Bidang Litbang Bappeda (tanpa kirim ulang atau ubah data sebelum arahan).

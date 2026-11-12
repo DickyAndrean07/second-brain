@@ -1,7 +1,7 @@
 ---
 type: index
 title: Second Brain Master Index
-updated: 2026-11-11
+updated: 2026-11-12
 ---
 
 # 🧠 Second Brain — Master Index
@@ -57,6 +57,7 @@ Spesifikasi produk, arsitektur teknis, dan PRD proyek yang dibangun:
 - [[wiki/projects/edunotify-tasks|Paket Task Implementasi EduNotify MVP (Handoff Bagus)]] — Spesifikasi 6 task Kanban resmi implementasi EduNotify untuk Bagus mencakup kriteria DoD, dependensi, dan batasan keamanan.
 - [[wiki/projects/edunotify-design-system|EduNotify Design System — Desktop & Mobile Webapp]] — Acuan visual resmi redesain UI EduNotify (desktop Light/Dark & mobile responsive) berdasarkan referensi edunotify-design-reference-desktop-mobile.html (Logo 03 Insight).
 - [[wiki/projects/usulan-ai-automation-magang-diskominfo-pt-gcs|Usulan Proyek AI Automation Magang — Diskominfo Gresik vs PT GCS]] — Pengajuan SEPEKAN Selasa sore 10 Nov masih Verifikasi pada Kamis siang 12 Nov (belum genap dua hari); bila tetap sama Jumat pagi, konfirmasi ke Litbang Bappeda sebelum jadwal mulai Senin 16 Nov.
+- [[wiki/projects/eksplorasi-magang-diskominfo-lamongan|Eksplorasi Magang — Diskominfo Kabupaten Lamongan]] — Hasil inspeksi `lamongankab.go.id` & `diskominfo.lamongankab.go.id` (12 Nov 2026), prosedur magang resmi (WFO, cek kuota WA/email, maks H-14), serta 3 opsi ide proyek untuk IKP, CSIRT, dan Aptika.
 - [[wiki/projects/agrumea-replication-test|Agrumea Farm — Uji Rekonstruksi Website]] — 17 rute `/en`, 22 capture; mockup Home/Pantry/Orange masih review. Arsip evidence diperbaiki dan diverifikasi; menunggu verdict Diva dan sign-off visual Dicky untuk implementasi penuh.
 - [[wiki/projects/visual-engine|Visual Engine — Browser Automation & Animation Intelligence]] — Visi utama: bahan diskusi orderan web scrollytelling; video rekaman browser oleh Diva/engine menjadi evidence gerak utama, dipasangkan dengan log input/timestamp, screenshot keyframe, dan isi per section. Video dari Dicky opsional; fitur perekaman belum diimplementasikan. Branch `b0661b0` baru menambah screenshot per wheel pulse.
 - [[wiki/projects/hermes-web-studio|Hermes Web Studio — Handover Context & Quality Gate Architecture]] — Dokumen acuan arsitektur alur kerja web development bertenaga AI (Phase 4A–4D), integrasi Visual Engine, dan protokol review quality gate untuk evaluasi Codex Desktop.
