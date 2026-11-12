@@ -11,6 +11,10 @@ Setiap entri diawali dengan prefix `## [YYYY-MM-DD] action | Title` agar mudah d
 
 ---
 
+## [2026-11-12] update | Rotasi Rounded Decagon Agrumea Mengikuti Slide Produk
+- **Target Files**: [[wiki/projects/agrumea-replication-test.md]], [[index.md]]
+- **Highlights**: `back-slider-home.svg` dibuka clipPath-nya (`1420x1485`) dan `--jar-shape-rotation` + `--jar-circle-rotation` pada `design-mockup.html` diset `-(H - 2) * 36deg` sehingga poligon marun dan badge teks oranye berputar searah dan sekecepatan geser produk (`~36°`/produk). `check-mockup.mjs`, `check-links.mjs`, `check-motion.mjs`, serta cek preview `127.0.0.1:8000` desktop & mobile lulus.
+
 ## [2026-11-12] research | Eksplorasi Magang Diskominfo Lamongan
 - **Target Files**: [[wiki/projects/eksplorasi-magang-diskominfo-lamongan.md]], [[index.md]]
 - **Highlights**: Inspeksi read-only `lamongankab.go.id`, `diskominfo.lamongankab.go.id`, `csirt.lamongankab.go.id`, `spbe.lamongankab.go.id`, dan `bapperida.lamongankab.go.id`. Tercatat prosedur magang resmi Diskominfo Lamongan (WFO, cek kuota dulu via WA/email, kirim surat pengantar + proposal max H-14) serta temuan teknis dan 3 peluang proyek magang (Lapor Pak YES!/PPID, CSIRT/domain spoofing monitor, audit web OPD).
