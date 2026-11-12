@@ -11,6 +11,10 @@ Setiap entri diawali dengan prefix `## [YYYY-MM-DD] action | Title` agar mudah d
 
 ---
 
+## [2026-11-12] fix | Penyelarasan Rotasi Agrumea Sesuai Video Situs Asli
+- **Target Files**: [[wiki/projects/agrumea-replication-test.md]], [[index.md]]
+- **Highlights**: Inspeksi video `video_f8ec7973d0d2.mp4` dan bundle `fKmsXwpK.js` memastikan pada situs asli poligon marun `back-slider-home.svg` statis (parallax kursor saja), sedangkan `circle-text-en.svg` berputar `~4°`/produk. Mockup dikembalikan ke poligon statis, rumus rotasi badge diperbaiki memakai `stepPx`, dan fase tilt toples disamakan (`check-mockup.mjs`, `check-links.mjs`, `check-motion.mjs` lulus).
+
 ## [2026-11-12] update | Rotasi Rounded Decagon Agrumea Mengikuti Slide Produk
 - **Target Files**: [[wiki/projects/agrumea-replication-test.md]], [[index.md]]
 - **Highlights**: `back-slider-home.svg` dibuka clipPath-nya (`1420x1485`) dan `--jar-shape-rotation` + `--jar-circle-rotation` pada `design-mockup.html` diset `-(H - 2) * 36deg` sehingga poligon marun dan badge teks oranye berputar searah dan sekecepatan geser produk (`~36°`/produk). `check-mockup.mjs`, `check-links.mjs`, `check-motion.mjs`, serta cek preview `127.0.0.1:8000` desktop & mobile lulus.
