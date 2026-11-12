@@ -11,6 +11,10 @@ Setiap entri diawali dengan prefix `## [YYYY-MM-DD] action | Title` agar mudah d
 
 ---
 
+## [2026-11-12] update | Ganti Produk Mockup ke 6 Produk Pupuk
+- **Target Files**: [[wiki/projects/agrumea-replication-test.md]], [[index.md]]
+- **Highlights**: Ekstrak 6 SVG produk pupuk (`urea-petro.svg` s.d. `npk-phonska-plus.svg`) dari `katalog-produk-pupuk.html`, perbarui carousel hero (6 item), katalog 3×2, dan detail produk dinamis di `agrumea-replica`. Karena PNG sumber berlatar solid dan karung berwarna putih, dipakai kartu putih membulat alih-alih cutout paksa. Semua 3 skrip cek (`jarCount: 6`) dan HTTP 200 di `127.0.0.1:8000` lulus.
+
 ## [2026-11-12] fix | Penyelarasan Rotasi Agrumea Sesuai Video Situs Asli
 - **Target Files**: [[wiki/projects/agrumea-replication-test.md]], [[index.md]]
 - **Highlights**: Inspeksi video `video_f8ec7973d0d2.mp4` dan bundle `fKmsXwpK.js` memastikan pada situs asli poligon marun `back-slider-home.svg` statis (parallax kursor saja), sedangkan `circle-text-en.svg` berputar `~4°`/produk. Mockup dikembalikan ke poligon statis, rumus rotasi badge diperbaiki memakai `stepPx`, dan fase tilt toples disamakan (`check-mockup.mjs`, `check-links.mjs`, `check-motion.mjs` lulus).
