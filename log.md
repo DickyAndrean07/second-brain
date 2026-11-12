@@ -13,7 +13,7 @@ Setiap entri diawali dengan prefix `## [YYYY-MM-DD] action | Title` agar mudah d
 
 ## [2026-11-12] status | Pengajuan PKL Diskominfo Masih Verifikasi
 - **Target Files**: [[wiki/projects/usulan-ai-automation-magang-diskominfo-pt-gcs.md]], [[index.md]]
-- **Highlights**: Screenshot akun Dicky dan daftar publik SEPEKAN masih menampilkan tahap Verifikasi pada 12 Nov 2026. Alasan dan SLA tidak diketahui; karena rencana mulai 16 Nov, sarankan konfirmasi kelengkapan/progres ke Bidang Litbang Bappeda via kontak resmi (tanpa kirim ulang atau ubah data sebelum arahan).
+- **Highlights**: Dicky mengirim pengajuan Selasa sore 10 Nov 2026; Kamis siang 12 Nov status pada screenshot akun dan daftar publik masih Verifikasi, belum genap dua hari sejak pengiriman. Alasan/SLA tidak diketahui; karena rencana mulai Senin 16 Nov, bila belum berubah Jumat pagi 13 Nov sarankan konfirmasi kelengkapan/progres ke Bidang Litbang Bappeda (tanpa kirim ulang atau ubah data sebelum arahan).
 
 ## [2026-11-11] decision | Video Sebagai Bukti Utama Scrollytelling
 - **Target Files**: [[wiki/projects/visual-engine.md]], [[index.md]]
