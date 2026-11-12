@@ -70,3 +70,10 @@ Spesifikasi produk, arsitektur teknis, dan PRD proyek yang dibangun:
 Analisis lintas-dokumen, jawaban mendalam terhadap pertanyaan riset, dan cetak biru komprehensif:
 
 - [[wiki/synthesis/arsitektur-lengkap-ai-team-otonom|Arsitektur Lengkap AI Team Otonom untuk Bisnis]] — Cetak biru (*blueprint*) 5-layer terintegrasi menggabungkan infrastruktur VPS, memori multi-lapis, orkestrasi multi-agent, skill SOP, integrasi data Google Workspace, dan observabilitas Ruang 3D.
+
+---
+
+## 📥 Inbox (`wiki/inbox.md`)
+Catatan sementara dan referensi baru yang belum dikategorikan:
+
+- [[wiki/inbox|Inbox Referensi & Catatan Sementara]] — Menyimpan `https://jjettas.com/` (situs Justin Jefferson) untuk dibedah nanti.

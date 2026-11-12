@@ -11,6 +11,10 @@ Setiap entri diawali dengan prefix `## [YYYY-MM-DD] action | Title` agar mudah d
 
 ---
 
+## [2026-11-12] inbox | Simpan Referensi Web jjettas.com untuk Dibedah
+- **Target Files**: [[wiki/inbox.md]], [[index.md]]
+- **Highlights**: Menyimpan URL `https://jjettas.com/` (Justin Jefferson) beserta gambaran singkat cek awal (preloader `0%`, Signature Moments, Partnerships) ke `wiki/inbox.md` untuk inspeksi mendalam nanti.
+
 ## [2026-11-12] decision | Slot Magang PT GCS Diberikan ke Teman
 - **Target Files**: [[wiki/projects/usulan-ai-automation-magang-diskominfo-pt-gcs.md]], [[index.md]]
 - **Highlights**: Mas Dicky melepas slot magang PT GCS ke temannya. PT GCS tidak lagi menjadi cadangan aktif; prioritas tetap menunggu verifikasi SEPEKAN Diskominfo Gresik sambil mengaktifkan cadangan Diskominfo Lamongan (atau Diskominfo Jatim lewat SIMA prodi).
