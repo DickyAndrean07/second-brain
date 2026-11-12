@@ -2,7 +2,7 @@
 type: project-proposal
 title: Usulan Proyek AI Automation Magang — Diskominfo Gresik vs PT GCS
 created: 2026-11-05
-updated: 2026-11-11
+updated: 2026-11-12
 status: draft
 tags:
   - magang
@@ -34,7 +34,7 @@ Dokumen referensi eksplorasi usulan sistem berbasis **Web Development** dan **AI
 > **"PENERAPAN AI AUTOMATION UNTUK OPTIMALISASI LAYANAN DIGITAL DAN MONITORING KEAMANAN SPBE PADA DINAS KOMUNIKASI DAN INFORMATIKA KABUPATEN GRESIK"**
 - **Fungsi**: Digunakan pada kolom form *Judul Kegiatan* portal SEPEKAN Bappeda Gresik dan sampul dokumen proposal magang/PKL.
 - **Cakupan Payung**: Mengakomodasi 2 pilar kebutuhan utama Diskominfo: Optimalisasi Layanan Digital (Aptika / Lapor GUS & Service Desk) serta Monitoring Keamanan SPBE (Persandian / CSIRT Subdomain Guard).
-- **Status Pengajuan SEPEKAN (11 Nov 2026)**: Daftar publik resmi mencantumkan M. Dicky Andrean di baris 35 dengan Perihal berupa judul proposal yang sama dan status **Verifikasi** (`https://sepekan.gresikkab.go.id/pengajuan/6`). Baris 36–37 bertanda “Selesai”, tetapi daftar menampilkan periode kegiatan, bukan tanggal submit; karena itu urutan baris tidak membuktikan mereka mengajukan lebih dulu/akhir dan tidak menjelaskan sebab status berbeda. Mas Dicky melaporkan statusnya masih Verifikasi tepat 24 jam setelah pengajuan. Laman publik yang diperiksa tidak menyebut batas waktu verifikasi, jadi durasi itu sendiri belum membuktikan ada kesalahan. Alur resmi yang ditampilkan portal: Registrasi Online → Verifikasi Data → Lengkapi Data → Persetujuan Litbang → Ajukan Izin → Download Rekomendasi. Alasan spesifik tetap perlu dikonfirmasi ke Bappeda/Litbang. Status Verifikasi belum berarti ACC/diterima maupun ditolak.
+- **Pengecekan ulang 12 Nov 2026**: Pada 11 Nov daftar publik juga mencatat status **Verifikasi**; urutan baris tidak membuktikan tanggal pengajuan karena tabel hanya menampilkan periode kegiatan. Screenshot akun SEPEKAN Mas Dicky pada 12 Nov memperlihatkan tahap biru **Verifikasi** (verifikasi data yang diunggah); tahap berikutnya ACC Instansi/ACC Brida/Selesai belum tercapai. Daftar publik `/pengajuan/6` juga masih menulis status **Verifikasi**. Ini belum menandakan diterima atau ditolak; alasan spesifik dan batas waktunya tidak ditampilkan di portal. Karena rencana PKL mulai **16 Nov 2026**, disarankan follow-up ke **Bidang Litbang Bappeda Kabupaten Gresik** lewat kontak resmi pada `/hubungi` untuk memastikan kelengkapan berkas dan proses sebelum hari mulai. Jangan mengajukan ulang/mengubah data tanpa arahan petugas.
 
 ### 1. AI Subdomain Guard & Visual Deface Inspector (Cybersecurity AI) ⭐ [Rekomendasi Utama]
 - **Latar Belakang Masalah**:

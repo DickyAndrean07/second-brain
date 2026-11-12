@@ -11,6 +11,10 @@ Setiap entri diawali dengan prefix `## [YYYY-MM-DD] action | Title` agar mudah d
 
 ---
 
+## [2026-11-12] status | Pengajuan PKL Diskominfo Masih Verifikasi
+- **Target Files**: [[wiki/projects/usulan-ai-automation-magang-diskominfo-pt-gcs.md]], [[index.md]]
+- **Highlights**: Screenshot akun Dicky dan daftar publik SEPEKAN masih menampilkan tahap Verifikasi pada 12 Nov 2026. Alasan dan SLA tidak diketahui; karena rencana mulai 16 Nov, sarankan konfirmasi kelengkapan/progres ke Bidang Litbang Bappeda via kontak resmi (tanpa kirim ulang atau ubah data sebelum arahan).
+
 ## [2026-11-11] decision | Video Sebagai Bukti Utama Scrollytelling
 - **Target Files**: [[wiki/projects/visual-engine.md]], [[index.md]]
 - **Highlights**: Mas Dicky menyetujui fokus Visual Engine pada referensi scroll motion/scrollytelling dan mengusulkan video karena screenshot tidak menangkap alur gerak. Rekomendasi: cukup kirim URL, Diva/engine merekam sendiri read-only desktop/mobile; video pengguna opsional sebagai pembanding, video dipasangkan log input/timestamp dan keyframe per section. Playwright/FFmpeg tersedia, namun integrasi perekaman belum dibuat; jangan klaim sudah ada.
