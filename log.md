@@ -15,6 +15,10 @@ Setiap entri diawali dengan prefix `## [YYYY-MM-DD] action | Title` agar mudah d
 - **Target Files**: [[wiki/inbox.md]], [[index.md]]
 - **Highlights**: Menyimpan URL `https://jjettas.com/` (Justin Jefferson) beserta gambaran singkat cek awal (preloader `0%`, Signature Moments, Partnerships) ke `wiki/inbox.md` untuk inspeksi mendalam nanti.
 
+## [2026-11-13] feat | Lampu Sorot Avatar & Bintang Interaktif Web Portfolio
+- **Target Files**: [[wiki/projects/katalog-proyek-dan-infra-vps.md]], [[index.md]]
+- **Highlights**: Mengimplementasikan interaksi lampu sorot avatar pada `/home/ubuntu/webPortofolio` di branch `feature/interactive-portrait-lamp` (commit `d002c28`). Foto wajah default gelap (`brightness(0.2)`), ada badge penanda interaksi (`💡 Klik untuk Menyalakan`), saat diklik menyala terang (`brightness(1)`) disertai radial spotlight hangat dan 11 bintang kilau (*twinkling stars*). Build lulus, preview aktif di `http://127.0.0.1:4173`.
+
 ## [2026-11-13] status | SEPEKAN Jumat Sore Masih Verifikasi
 - **Target Files**: [[wiki/projects/usulan-ai-automation-magang-diskominfo-pt-gcs.md]], [[index.md]]
 - **Highlights**: Cek live Jumat 13 Nov 14:45 WIB: status SEPEKAN baris 39 tetap Verifikasi. Kantor tutup 16:00 WIB, akhir pekan libur. Senin 16 Nov jadwal mulai awal terancam mundur jika surat belum terbit.

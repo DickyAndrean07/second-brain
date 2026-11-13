@@ -14,11 +14,12 @@ tags:
 
 Catatan ringkas proyek paralel dan layanan infrastruktur VPS yang dipindahkan dari memori internal agen agar konteks tetap ramping.
 
-## 1. Web Profile (`dickyandrean.my.id`)
+## 1. Web Profile (`dickyandrean.my.id` / `webPortofolio`)
 - **Tujuan:** Pintu utama personal brand Mas Dicky sekaligus promosi jasa web development dan AI automation.
-- **Konsep & Visual:** Gaya scrollytelling / scroll animation dengan tema gelap editorial (`#111827`, aksen `#A9A8FF`).
+- **Konsep & Visual:** Gaya scrollytelling / scroll animation dengan tema gelap editorial (`#111827`, aksen hangat/emas).
+- **Fitur Baru (13 Nov 2026):** Lampu sorot portrait interaktif di branch `feature/interactive-portrait-lamp` (commit `d002c28`). Foto wajah default gelap (`brightness(0.2)`), ada badge penanda interaksi (`💡 Klik untuk Menyalakan`), saat dipencet menyala terang (`brightness(1)`) disertai radial spotlight hangat dan 11 bintang kilau (*twinkling stars*) di sekeliling avatar.
 - **Halaman Office 3D:** Adaptasi khusus dari proyek **Ruang** (`mission-control-mvp/ruang`, Three.js / React Three Fiber) hanya untuk halaman `/office`, bukan seluruh website.
-- **Status & Repo:** `https://github.com/DickyAndrean07/web-profile.git` (homepage & preloader standalone di branch `bagus/web-profile-homepage`, rencana deploy ke VPS).
+- **Status & Repo:** `/home/ubuntu/webPortofolio` (remote `https://github.com/DickyAndrean07/web-profile.git`). Preview lokal aktif di `http://127.0.0.1:4173` via Termius port forwarding.
 
 ## 2. Rencana Nabungin
 - **Konsep:** Aplikasi web tabungan bersama yang terhubung dengan asisten bot Telegram multi-user.
