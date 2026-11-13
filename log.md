@@ -15,6 +15,10 @@ Setiap entri diawali dengan prefix `## [YYYY-MM-DD] action | Title` agar mudah d
 - **Target Files**: [[wiki/inbox.md]], [[index.md]]
 - **Highlights**: Menyimpan URL `https://jjettas.com/` (Justin Jefferson) beserta gambaran singkat cek awal (preloader `0%`, Signature Moments, Partnerships) ke `wiki/inbox.md` untuk inspeksi mendalam nanti.
 
+## [2026-11-13] style | Redupkan Cahaya Spotlight Lampu Avatar Portofolio
+- **Target Files**: [[wiki/projects/katalog-proyek-dan-infra-vps.md]]
+- **Highlights**: Menyesuaikan pencahayaan saat foto wajah diklik agar lebih hangat dan kalem pada branch `feature/interactive-portrait-lamp` (commit `734ffbd`): opasitas glow dikurangi dari 0.88 ke 0.52, blur dinaikkan ke 80px agar menyebar halus tanpa silau tajam, intensitas pendar bintang dan brightness avatar diturunkan ke level natural.
+
 ## [2026-11-13] style | Perbesar Avatar & Badge Cue Mobile Serta Geser Turun
 - **Target Files**: [[wiki/projects/katalog-proyek-dan-infra-vps.md]]
 - **Highlights**: Memperbesar komponen avatar wajah (+1 tingkat: max 460px / 96vw / 54svh) dan tombol badge lampu ("Klik untuk Menyalakan": padding 8x16px, font 12px) di mobile, serta menggeser posisinya turun (top 23svh, badge bottom 2%) pada branch `feature/interactive-portrait-lamp` (commit `78c5713`).
