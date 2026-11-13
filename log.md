@@ -15,6 +15,10 @@ Setiap entri diawali dengan prefix `## [YYYY-MM-DD] action | Title` agar mudah d
 - **Target Files**: [[wiki/inbox.md]], [[index.md]]
 - **Highlights**: Menyimpan URL `https://jjettas.com/` (Justin Jefferson) beserta gambaran singkat cek awal (preloader `0%`, Signature Moments, Partnerships) ke `wiki/inbox.md` untuk inspeksi mendalam nanti.
 
+## [2026-11-13] feat | Tali Saklar Lampu & Scroll-Pinning Hero Portofolio
+- **Target Files**: [[wiki/projects/katalog-proyek-dan-infra-vps.md]]
+- **Highlights**: Mengimplementasikan interaksi saklar tali (*pull cord*) dan scroll-pinning pada hero section di branch `feature/interactive-portrait-lamp` (commit `f539f7f`). Tali menggantung di sisi kanan teks judul dengan panah dan teks *"pull the cord!"*. Mendukung interaksi ganda: ditarik/diklik manual, atau otomatis tertarik saat di-scroll (Opsi B: pinning hero 220vh, saklar aktif di scroll 28%, mati kembali jika di-scroll balik ke atas).
+
 ## [2026-11-13] style | Redupkan Cahaya Spotlight Lampu Avatar Portofolio
 - **Target Files**: [[wiki/projects/katalog-proyek-dan-infra-vps.md]]
 - **Highlights**: Menyesuaikan pencahayaan saat foto wajah diklik agar lebih hangat dan kalem pada branch `feature/interactive-portrait-lamp` (commit `734ffbd`): opasitas glow dikurangi dari 0.88 ke 0.52, blur dinaikkan ke 80px agar menyebar halus tanpa silau tajam, intensitas pendar bintang dan brightness avatar diturunkan ke level natural.

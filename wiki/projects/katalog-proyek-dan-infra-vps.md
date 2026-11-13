@@ -17,7 +17,7 @@ Catatan ringkas proyek paralel dan layanan infrastruktur VPS yang dipindahkan da
 ## 1. Web Profile (`dickyandrean.my.id` / `webPortofolio`)
 - **Tujuan:** Pintu utama personal brand Mas Dicky sekaligus promosi jasa web development dan AI automation.
 - **Konsep & Visual:** Gaya scrollytelling / scroll animation dengan tema gelap editorial (`#111827`, aksen hangat/emas).
-- **Fitur Baru (13 Nov 2026):** Lampu sorot portrait interaktif & latar danau bulan purnama di branch `feature/interactive-portrait-lamp` (commit `734ffbd`). Foto wajah default gelap (`brightness(0.2)`), ada badge penanda interaksi (`💡 Klik untuk Menyalakan`), saat dipencet menyala terang (`brightness(1)`) disertai radial spotlight hangat, 11 bintang kilau (*twinkling stars*), dan crossfade latar belakang danau bulan purnama di balik teks hero.
+- **Fitur Baru (13 Nov 2026):** Lampu sorot portrait interaktif & latar danau bulan purnama di branch `feature/interactive-portrait-lamp` (commit `f539f7f`). Foto wajah default gelap (`brightness(0.2)`), ada badge penanda interaksi (`💡 Klik untuk Menyalakan`), saat dipencet menyala terang (`brightness(1)`) disertai radial spotlight hangat, 11 bintang kilau (*twinkling stars*), dan crossfade latar belakang danau bulan purnama di balik teks hero.
 - **Halaman Office 3D:** Adaptasi khusus dari proyek **Ruang** (`mission-control-mvp/ruang`, Three.js / React Three Fiber) hanya untuk halaman `/office`, bukan seluruh website.
 - **Status & Repo:** `/home/ubuntu/webPortofolio` (remote `https://github.com/DickyAndrean07/web-profile.git`). Preview lokal aktif di `http://127.0.0.1:4173` via Termius port forwarding.
 
