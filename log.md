@@ -15,6 +15,10 @@ Setiap entri diawali dengan prefix `## [YYYY-MM-DD] action | Title` agar mudah d
 - **Target Files**: [[wiki/inbox.md]], [[index.md]]
 - **Highlights**: Menyimpan URL `https://jjettas.com/` (Justin Jefferson) beserta gambaran singkat cek awal (preloader `0%`, Signature Moments, Partnerships) ke `wiki/inbox.md` untuk inspeksi mendalam nanti.
 
+## [2026-11-13] status | SEPEKAN Jumat Sore Masih Verifikasi
+- **Target Files**: [[wiki/projects/usulan-ai-automation-magang-diskominfo-pt-gcs.md]], [[index.md]]
+- **Highlights**: Cek live Jumat 13 Nov 14:45 WIB: status SEPEKAN baris 39 tetap Verifikasi. Kantor tutup 16:00 WIB, akhir pekan libur. Senin 16 Nov jadwal mulai awal terancam mundur jika surat belum terbit.
+
 ## [2026-11-12] decision | Slot Magang PT GCS Diberikan ke Teman
 - **Target Files**: [[wiki/projects/usulan-ai-automation-magang-diskominfo-pt-gcs.md]], [[index.md]]
 - **Highlights**: Mas Dicky melepas slot magang PT GCS ke temannya. PT GCS tidak lagi menjadi cadangan aktif; prioritas tetap menunggu verifikasi SEPEKAN Diskominfo Gresik sambil mengaktifkan cadangan Diskominfo Lamongan (atau Diskominfo Jatim lewat SIMA prodi).
