@@ -15,6 +15,10 @@ Setiap entri diawali dengan prefix `## [YYYY-MM-DD] action | Title` agar mudah d
 - **Target Files**: [[wiki/inbox.md]], [[index.md]]
 - **Highlights**: Menyimpan URL `https://jjettas.com/` (Justin Jefferson) beserta gambaran singkat cek awal (preloader `0%`, Signature Moments, Partnerships) ke `wiki/inbox.md` untuk inspeksi mendalam nanti.
 
+## [2026-11-13] style | Perbesar Avatar & Badge Cue Mobile Serta Geser Turun
+- **Target Files**: [[wiki/projects/katalog-proyek-dan-infra-vps.md]]
+- **Highlights**: Memperbesar komponen avatar wajah (+1 tingkat: max 460px / 96vw / 54svh) dan tombol badge lampu ("Klik untuk Menyalakan": padding 8x16px, font 12px) di mobile, serta menggeser posisinya turun (top 23svh, badge bottom 2%) pada branch `feature/interactive-portrait-lamp` (commit `78c5713`).
+
 ## [2026-11-13] style | Selaraskan Layout & Tipografi Mobile Hero Portofolio
 - **Target Files**: [[wiki/projects/katalog-proyek-dan-infra-vps.md]]
 - **Highlights**: Menyelaraskan proporsi mobile hero section di branch `feature/interactive-portrait-lamp` (commit `c7e5cf6`) mengikuti layout desktop: headline `HI, I'M DICKY` tebal lebar memenuhi viewport, spasi dan ukuran font kicker `WEB DEVELOPMENT & AI AUTOMATION / PORTFOLIO / 2026` dinaikkan agar jelas terbaca, dan posisi avatar diatur proporsional di bawah teks judul.
