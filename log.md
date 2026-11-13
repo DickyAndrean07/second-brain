@@ -15,6 +15,10 @@ Setiap entri diawali dengan prefix `## [YYYY-MM-DD] action | Title` agar mudah d
 - **Target Files**: [[wiki/inbox.md]], [[index.md]]
 - **Highlights**: Menyimpan URL `https://jjettas.com/` (Justin Jefferson) beserta gambaran singkat cek awal (preloader `0%`, Signature Moments, Partnerships) ke `wiki/inbox.md` untuk inspeksi mendalam nanti.
 
+## [2026-11-13] feat | Latar Danau Bulan Purnama Saat Lampu Avatar Nyala
+- **Target Files**: [[wiki/projects/katalog-proyek-dan-infra-vps.md]], [[index.md]]
+- **Highlights**: Menambahkan layer latar danau bulan purnama (`hero-moonlight.webp` & `.jpg`) yang melakukan crossfade mulus saat avatar diklik menyala di branch `feature/interactive-portrait-lamp` (commit `d23163a`). Dilengkapi overlay gradient agar teks nav & headline tetap kontras dan terbaca. Build & preview 127.0.0.1:4173 lulus verifikasi visual desktop & mobile.
+
 ## [2026-11-13] feat | Lampu Sorot Avatar & Bintang Interaktif Web Portfolio
 - **Target Files**: [[wiki/projects/katalog-proyek-dan-infra-vps.md]], [[index.md]]
 - **Highlights**: Mengimplementasikan interaksi lampu sorot avatar pada `/home/ubuntu/webPortofolio` di branch `feature/interactive-portrait-lamp` (commit `d002c28`). Foto wajah default gelap (`brightness(0.2)`), ada badge penanda interaksi (`💡 Klik untuk Menyalakan`), saat diklik menyala terang (`brightness(1)`) disertai radial spotlight hangat dan 11 bintang kilau (*twinkling stars*). Build lulus, preview aktif di `http://127.0.0.1:4173`.
