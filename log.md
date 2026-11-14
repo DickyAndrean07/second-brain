@@ -15,6 +15,10 @@ Setiap entri diawali dengan prefix `## [YYYY-MM-DD] action | Title` agar mudah d
 - **Target Files**: [[wiki/inbox.md]], [[index.md]]
 - **Highlights**: Menyimpan URL `https://jjettas.com/` (Justin Jefferson) beserta gambaran singkat cek awal (preloader `0%`, Signature Moments, Partnerships) ke `wiki/inbox.md` untuk inspeksi mendalam nanti.
 
+## [2026-11-14] feat | Subtitle Sinkron & Tombol CC Panggung Teater Portofolio
+- **Target Files**: [[wiki/projects/katalog-proyek-dan-infra-vps.md]]
+- **Highlights**: Menambahkan subtitle dinamis kalimat per kalimat yang tersinkronisasi presisi dengan audio VO ElevenLabs pada panggung teater About Me di branch `feature/interactive-portrait-lamp` (commit `e734925`). Dilengkapi tombol toggle `[CC Sub: ON/OFF]` pada bar kontrol panggung dan file subtitle eksternal `public/theater/assets/audio/subtitles.srt`.
+
 ## [2026-11-14] feat | Tombol Kontrol Play/Pause & Suara Otomatis Panggung Teater
 - **Target Files**: [[wiki/projects/katalog-proyek-dan-infra-vps.md]]
 - **Highlights**: Menambahkan tombol Play/Pause visual di tengah panggung dan bar kontrol teater (`[▶ Putar]`, `[↺ Ulang]`, `[🔊 Suara Otomatis]`) pada branch `feature/interactive-portrait-lamp` (commit `6df3560`). Begitu tombol Play ditekan oleh pengunjung, suara VO ElevenLabs langsung menyala otomatis tanpa halangan browser autoplay policy.
