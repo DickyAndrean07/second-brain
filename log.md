@@ -15,6 +15,10 @@ Setiap entri diawali dengan prefix `## [YYYY-MM-DD] action | Title` agar mudah d
 - **Target Files**: [[wiki/inbox.md]], [[index.md]]
 - **Highlights**: Menyimpan URL `https://jjettas.com/` (Justin Jefferson) beserta gambaran singkat cek awal (preloader `0%`, Signature Moments, Partnerships) ke `wiki/inbox.md` untuk inspeksi mendalam nanti.
 
+## [2026-11-14] feat | Transisi Langsung Hero ke About Me (Hapus Marquee)
+- **Target Files**: [[wiki/projects/katalog-proyek-dan-infra-vps.md]]
+- **Highlights**: Menghapus section Marquee dari alur halaman di branch `feature/interactive-portrait-lamp` (commit `6527fa3`). Selesai dari scroll-pinning Hero section, halaman langsung menyambung ke About Me (teks scroll-reveal dipercepat agar menyala putih penuh tepat di tengah layar, info UMG, dan tombol Download CV).
+
 ## [2026-11-14] feat | Ganti Latar Belakang Hero dengan Teras Rooftop Malam
 - **Target Files**: [[wiki/projects/katalog-proyek-dan-infra-vps.md]]
 - **Highlights**: Mengganti latar belakang hero di branch `feature/interactive-portrait-lamp` (commit `528857e`) dengan teras rooftop basah mewah malam hari (`hero-rooftop.webp` & `.jpg`). Pantulan lampu lantai dan bokeh lampu gedung pencakar langit berpadu serasi dengan pencahayaan hangat avatar.
