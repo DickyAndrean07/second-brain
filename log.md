@@ -15,6 +15,10 @@ Setiap entri diawali dengan prefix `## [YYYY-MM-DD] action | Title` agar mudah d
 - **Target Files**: [[wiki/inbox.md]], [[index.md]]
 - **Highlights**: Menyimpan URL `https://jjettas.com/` (Justin Jefferson) beserta gambaran singkat cek awal (preloader `0%`, Signature Moments, Partnerships) ke `wiki/inbox.md` untuk inspeksi mendalam nanti.
 
+## [2026-11-14] feat | Tombol Kontrol Play/Pause & Suara Otomatis Panggung Teater
+- **Target Files**: [[wiki/projects/katalog-proyek-dan-infra-vps.md]]
+- **Highlights**: Menambahkan tombol Play/Pause visual di tengah panggung dan bar kontrol teater (`[▶ Putar]`, `[↺ Ulang]`, `[🔊 Suara Otomatis]`) pada branch `feature/interactive-portrait-lamp` (commit `6df3560`). Begitu tombol Play ditekan oleh pengunjung, suara VO ElevenLabs langsung menyala otomatis tanpa halangan browser autoplay policy.
+
 ## [2026-11-14] feat | Integrasi Kartun Panggung Teater Bang Motion ke About Me
 - **Target Files**: [[wiki/projects/katalog-proyek-dan-infra-vps.md]]
 - **Highlights**: Memasang pertunjukan kartun panggung teater SVG bersendi Bang Motion ke section About Me pada branch `feature/interactive-portrait-lamp` (commit `c396842`). Disertai audio narasi Voice-Over ElevenLabs (`assets/audio/vo.mp3`), bingkai proscenium teater beraksen emas, 4 babak panggung berdurasi 28.88 detik, serta kontrol interaktif klik panggung / tombol Space.
