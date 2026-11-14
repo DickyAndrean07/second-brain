@@ -15,6 +15,10 @@ Setiap entri diawali dengan prefix `## [YYYY-MM-DD] action | Title` agar mudah d
 - **Target Files**: [[wiki/inbox.md]], [[index.md]]
 - **Highlights**: Menyimpan URL `https://jjettas.com/` (Justin Jefferson) beserta gambaran singkat cek awal (preloader `0%`, Signature Moments, Partnerships) ke `wiki/inbox.md` untuk inspeksi mendalam nanti.
 
+## [2026-11-14] style | Perlambat Kecepatan Scroll Hero Portofolio
+- **Target Files**: [[wiki/projects/katalog-proyek-dan-infra-vps.md]]
+- **Highlights**: Memperpanjang lintasan scroll-pinning hero dari 150vh ke 260vh pada branch `feature/interactive-portrait-lamp` (commit `b4e239a`). Pergantian cahaya avatar dan kemunculan pemandangan kota berlangsung bertahap dalam rentang ~580px scroll, diikuti area showcase terang penuh sebelum layar berpindah ke section Marquee.
+
 ## [2026-11-14] style | Terangkan Latar Belakang Cityscape Hero Portofolio
 - **Target Files**: [[wiki/projects/katalog-proyek-dan-infra-vps.md]]
 - **Highlights**: Meningkatkan kecerahan latar belakang perkotaan malam di branch `feature/interactive-portrait-lamp` (commit `1ca7f2c`): brightness gambar dinaikkan ke 0.88 dan lapisan overlay gelap diperhalus agar detail gedung dan jalan tol lebih jelas tanpa merusak keterbacaan teks.
