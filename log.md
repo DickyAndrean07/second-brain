@@ -15,6 +15,10 @@ Setiap entri diawali dengan prefix `## [YYYY-MM-DD] action | Title` agar mudah d
 - **Target Files**: [[wiki/inbox.md]], [[index.md]]
 - **Highlights**: Menyimpan URL `https://jjettas.com/` (Justin Jefferson) beserta gambaran singkat cek awal (preloader `0%`, Signature Moments, Partnerships) ke `wiki/inbox.md` untuk inspeksi mendalam nanti.
 
+## [2026-11-14] feat | Ganti Latar Belakang Hero dengan Cityscape Malam
+- **Target Files**: [[wiki/projects/katalog-proyek-dan-infra-vps.md]]
+- **Highlights**: Mengganti gambar latar belakang hero di branch `feature/interactive-portrait-lamp` (commit `1ca74c7`) dengan panorama gedung bertingkat dan jejak lampu jalan tol malam hari (`hero-cityscape.webp` & `.jpg`). Vinyet gradient menjaga teks tetap kontras dan menyatu dengan pendar hangat avatar.
+
 ## [2026-11-14] style | Sesuaikan Posisi Judul Mobile Tepat di Atas Kepala
 - **Target Files**: [[wiki/projects/katalog-proyek-dan-infra-vps.md]]
 - **Highlights**: Menggeser posisi judul `HI, I'M DICKY` di mobile turun (margin-top clamp 32px s.d. 44px) di branch `feature/interactive-portrait-lamp` (commit `475df35`) agar menempel pas tepat di atas puncak rambut avatar tanpa gap renggang.
