@@ -15,6 +15,10 @@ Setiap entri diawali dengan prefix `## [YYYY-MM-DD] action | Title` agar mudah d
 - **Target Files**: [[wiki/inbox.md]], [[index.md]]
 - **Highlights**: Menyimpan URL `https://jjettas.com/` (Justin Jefferson) beserta gambaran singkat cek awal (preloader `0%`, Signature Moments, Partnerships) ke `wiki/inbox.md` untuk inspeksi mendalam nanti.
 
+## [2026-11-14] style | Terangkan Latar Belakang Cityscape Hero Portofolio
+- **Target Files**: [[wiki/projects/katalog-proyek-dan-infra-vps.md]]
+- **Highlights**: Meningkatkan kecerahan latar belakang perkotaan malam di branch `feature/interactive-portrait-lamp` (commit `1ca7f2c`): brightness gambar dinaikkan ke 0.88 dan lapisan overlay gelap diperhalus agar detail gedung dan jalan tol lebih jelas tanpa merusak keterbacaan teks.
+
 ## [2026-11-14] feat | Ganti Latar Belakang Hero dengan Cityscape Malam
 - **Target Files**: [[wiki/projects/katalog-proyek-dan-infra-vps.md]]
 - **Highlights**: Mengganti gambar latar belakang hero di branch `feature/interactive-portrait-lamp` (commit `1ca74c7`) dengan panorama gedung bertingkat dan jejak lampu jalan tol malam hari (`hero-cityscape.webp` & `.jpg`). Vinyet gradient menjaga teks tetap kontras dan menyatu dengan pendar hangat avatar.
