@@ -2,7 +2,7 @@
 type: concept
 title: "Multi-Agent System"
 created: 2026-10-22
-updated: 2026-10-22
+updated: 2026-11-11
 tags:
   - concept/ai-team
   - concept/multi-agent
@@ -56,6 +56,11 @@ graph TD
 - **Lead Agent**: Menyusun rangkuman tujuan dan mendelegasikan ke divisi teknis.
 - **Lead Engineer Agent**: Membuat *product specification*, *implementation plan*, dan melakukan review hasil coding.
 - **[[wiki/entities/opencode|OpenCode]]**: Mengeksekusi penulisan kode, menjalankan dev server, testing unit, dan memperbaiki bug (*self-healing code loop*).
+
+## Status Tim Mas Dicky (11 Nov 2026)
+- Profil `web-dev-bagus` resmi dihapus Mas Dicky pada 11 Nov 2026 (`hermes profile delete web-dev-bagus -y`); sebelumnya profil `mia` juga sudah dihapus. Sekarang sistem berjalan dengan **1 agen aktif: Diva** sebagai asisten pribadi, kurator Second Brain, sekaligus pelaksana langsung task teknis/coding.
+- Enam skill teknis dari Hub skills.sh dipasang di Diva: `antislop`, `antislop-ui`, `diagnosing-bugs`, `frontend-design`, `gsap-scrolltrigger`, `web-design-guidelines`. Tiga skill lokal non-video milik proyek ikut dipertahankan di Diva sebelum penghapusan Bagus: `personal-portfolio-development`, `virtual-office-3d`, dan `devops/vps-static-deployment-workflow`. Empat skill HyperFrames & Media (`creative/hyperframes`, `hyperframes-cli`, `hyperframes-registry`, `media-use`) sengaja dilewati sesuai pilihan Mas Dicky.
+- Workspace existing (mis. task Agrumea `t_f9b58745` dan worktree Visual Engine `t_e8e48f26`) tetap utuh dan ditangani langsung oleh Diva.
 
 ## 🧩 Hubungan dengan Konsep Lain
 - Membutuhkan: [[wiki/concepts/sandbox-security]] — setiap agent memiliki folder terisolasi di Google Drive.
