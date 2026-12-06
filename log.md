@@ -11,6 +11,18 @@ Setiap entri diawali dengan prefix `## [YYYY-MM-DD] action | Title` agar mudah d
 
 ---
 
+## [2026-12-06] progress | B03/B04 Lokal, Demo Seeded, Browser Action Belum Terbukti
+- **Target Files**: [[wiki/projects/mvp-awal-ai-subdomain-guard.md]], [[index.md]]
+- **Highlights**: Menurut agent laptop, B03/B04 commit lokal 89441f9, 496/496 tes lulus, dua tabel additive rehearsed, DB riil tak berubah, backup privat dipertahankan, T05 strict BLOCKED. Demo browser 8041 seeded dan instruksi melarang klik probe; belum ada bukti aksi B03/B04 dari browser sampai job/evidence. Dicky sebaiknya cek tampilan read-only tanpa mengaktifkan sesi publik; agent buktikan alur tombol pada fixture loopback yang dipagari.
+
+## [2026-12-06] decision | Agent Laptop Implementasi B03 dan B04 Sekaligus
+- **Target Files**: [[wiki/projects/mvp-awal-ai-subdomain-guard.md]], [[index.md]]
+- **Highlights**: Dicky meminta prompt agar agent laptop langsung mengerjakan B03 availability dan B04 sertifikat TLS, bukan memilih salah satu. Keduanya tambahan opsional yang mentor izinkan bila waktu tersedia, kandidat fokus artikel, sedangkan deteksi judol tetap inti. Jaga data/worktree, test fixture dan browser, tidak otomatis probe publik/ubah T05 strict, tanpa push/merge/deploy.
+
+## [2026-12-06] clarification | B03/B04 Opsional untuk Kandidat Artikel Dicky
+- **Target Files**: [[wiki/projects/mvp-awal-ai-subdomain-guard.md]], [[index.md]]
+- **Highlights**: Dicky melaporkan Mas Aris mengutamakan deteksi judol/SEO spam tetapi membolehkan fitur tambahan B03 availability dan B04 sertifikat TLS bila ada waktu. Dicky ingin keduanya karena lebih dipahami dan mempertimbangkannya untuk artikel. Tetap opsional/TODO, tidak mengubah T05 full BLOCKED atau memicu probe publik baru; evaluasi artikel butuh implementasi dan uji nyata.
+
 ## [2026-12-06] research | Inventaris Kategori Layanan Publik dan 20 Subdomain
 - **Target Files**: [[wiki/projects/ai-subdomain-guard-kategori-layanan-publik-gresik.md]], [[wiki/projects/mvp-awal-ai-subdomain-guard.md]], [[index.md]]
 - **Highlights**: Diva menelusuri 13 filter kategori untuk `jenis=Layanan Publik`, cocokkan 40 kartu dengan paginasi tanpa kategori (3 halaman), saring link HTTPS exact `*.gresikkab.go.id`: 20 subdomain unik. Tiga kategori memiliki 0 subdomain sesuai filter; portal berisi beberapa link domain luar dan satu subdomain dapat punya banyak path layanan (Silopinter). Data dicatat sebagai inventaris sumber, belum diimpor/scan otomatis.
